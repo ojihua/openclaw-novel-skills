@@ -1,0 +1,83 @@
+{
+  "chapter_number": 115,
+  "title": "雪山之",
+  "summary": "第115章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->悬疑->温情->决心",
+  "character_focus": [
+    "苏婉儿",
+    "莫问天",
+    "陆天机"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "医院",
+      "time": "傍晚",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3667
+    },
+    {
+      "scene_number": 2,
+      "location": "逆天阁密室",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3732
+    },
+    {
+      "scene_number": 3,
+      "location": "机场",
+      "time": "夜晚",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3895
+    },
+    {
+      "scene_number": 4,
+      "location": "秘境",
+      "time": "深夜",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3652
+    }
+  ],
+  "foreshadowing_setups": [
+    "天空中的云彩形成了奇怪的图案",
+    "陆天机感觉有人在暗中跟踪",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展115-1",
+    "情节发展115-2",
+    "情节发展115-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第115章自然收束，为第116章铺垫",
+  "connection_to_next": "铺垫第116章的情节发展"
+}

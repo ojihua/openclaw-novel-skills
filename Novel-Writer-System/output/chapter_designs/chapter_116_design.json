@@ -1,0 +1,65 @@
+{
+  "chapter_number": 116,
+  "title": "雪山",
+  "summary": "第116章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->恐惧->悲伤->希望",
+  "character_focus": [
+    "陆天机",
+    "莫问天"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "陆天机住处",
+      "time": "黄昏",
+      "characters": [
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3535
+    },
+    {
+      "scene_number": 2,
+      "location": "茶馆",
+      "time": "上午",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3909
+    },
+    {
+      "scene_number": 3,
+      "location": "张半仙住处",
+      "time": "夜晚",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3228
+    }
+  ],
+  "foreshadowing_setups": [
+    "陆天机感觉有人在暗中跟踪",
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "玉佩在特定时刻会发出微弱的光芒"
+  ],
+  "plot_points": [
+    "情节发展116-1",
+    "情节发展116-2",
+    "情节发展116-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第116章自然收束，为第117章铺垫",
+  "connection_to_next": "铺垫第117章的情节发展"
+}

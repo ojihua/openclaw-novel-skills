@@ -1,0 +1,90 @@
+{
+  "chapter_number": 127,
+  "title": "天下局",
+  "summary": "第127章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "恐惧->温情->愤怒->震惊",
+  "character_focus": [
+    "逆天阁杀手",
+    "张半仙",
+    "苏婉儿"
+  ],
+  "divination_element": "太乙神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "瀑布",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3316
+    },
+    {
+      "scene_number": 2,
+      "location": "茶馆",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3995
+    },
+    {
+      "scene_number": 3,
+      "location": "古道",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3605
+    },
+    {
+      "scene_number": 4,
+      "location": "悬崖",
+      "time": "傍晚",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3739
+    },
+    {
+      "scene_number": 5,
+      "location": "戈壁",
+      "time": "深夜",
+      "characters": [
+        "逆天阁杀手",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3543
+    }
+  ],
+  "foreshadowing_setups": [
+    "陆天机感觉有人在暗中跟踪",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展127-1",
+    "情节发展127-2",
+    "情节发展127-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第127章自然收束，为第128章铺垫",
+  "connection_to_next": "铺垫第128章的情节发展"
+}

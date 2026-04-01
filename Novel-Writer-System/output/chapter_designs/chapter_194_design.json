@@ -1,0 +1,82 @@
+{
+  "chapter_number": 194,
+  "title": "崩溃迷",
+  "summary": "第194章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->愤怒->悬疑->震惊",
+  "character_focus": [
+    "苏婉儿",
+    "莫倾城",
+    "张半仙",
+    "陆天机"
+  ],
+  "divination_element": "逆天诀",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "湖泊",
+      "time": "中午",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3292
+    },
+    {
+      "scene_number": 2,
+      "location": "逆天阁密室",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3454
+    },
+    {
+      "scene_number": 3,
+      "location": "冰川",
+      "time": "午夜",
+      "characters": [
+        "莫倾城",
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3720
+    },
+    {
+      "scene_number": 4,
+      "location": "古城",
+      "time": "中午",
+      "characters": [
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3751
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "陆天机感觉有人在暗中跟踪"
+  ],
+  "plot_points": [
+    "情节发展194-1",
+    "情节发展194-2",
+    "情节发展194-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第194章自然收束，为第195章铺垫",
+  "connection_to_next": "铺垫第195章的情节发展"
+}

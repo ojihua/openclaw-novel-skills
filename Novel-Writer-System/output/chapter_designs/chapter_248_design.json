@@ -1,0 +1,94 @@
+{
+  "chapter_number": 248,
+  "title": "感情局",
+  "summary": "第248章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->愤怒->悲伤->震惊",
+  "character_focus": [
+    "莫倾城",
+    "苏婉儿"
+  ],
+  "divination_element": "风水堪舆",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "昆仑山脚",
+      "time": "黄昏",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3891
+    },
+    {
+      "scene_number": 2,
+      "location": "戈壁",
+      "time": "下午",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3082
+    },
+    {
+      "scene_number": 3,
+      "location": "古道",
+      "time": "傍晚",
+      "characters": [
+        "逆天阁杀手",
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3532
+    },
+    {
+      "scene_number": 4,
+      "location": "沙漠",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "逆天阁杀手",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3451
+    },
+    {
+      "scene_number": 5,
+      "location": "昆仑山顶",
+      "time": "午夜",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3351
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "陆天机感觉有人在暗中跟踪",
+    "一只乌鸦一直在跟着他们",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展248-1",
+    "情节发展248-2",
+    "情节发展248-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第248章自然收束，为第249章铺垫",
+  "connection_to_next": "铺垫第249章的情节发展"
+}

@@ -1,0 +1,121 @@
+{
+  "chapter_number": 3,
+  "title": "紫微斗数",
+  "summary": "第3章包含5个场景：在街道的愤怒情节、在天机阁的决绝情节、在茶楼的恐惧情节",
+  "word_count_target": 15000,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "街道",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 2,
+      "location": "天机阁",
+      "time": "上午",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决绝",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 3,
+      "location": "茶楼",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 4,
+      "location": "昆仑山",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 5,
+      "location": "警局",
+      "time": "傍晚",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3000
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_type": "内心冲突",
+      "setup": "两难抉择",
+      "escalation": "天人交战",
+      "climax": "下定决心",
+      "resolution": "做出选择",
+      "intensity": 10
+    },
+    {
+      "conflict_type": "内心冲突",
+      "setup": "两难抉择",
+      "escalation": "天人交战",
+      "climax": "下定决心",
+      "resolution": "做出选择",
+      "intensity": 6
+    }
+  ],
+  "suspenses": [
+    {
+      "suspense_type": "时间压力",
+      "setup": "设置时间压力",
+      "maintenance": "维持时间压力的紧张感",
+      "resolution": "揭晓时间压力的真相"
+    },
+    {
+      "suspense_type": "信息差",
+      "setup": "设置信息差",
+      "maintenance": "维持信息差的紧张感",
+      "resolution": "揭晓信息差的真相"
+    }
+  ],
+  "foreshadowing_setups": [
+    {
+      "id": "FS001",
+      "description": "陆天机发现玉佩上的纹路似乎隐藏着什么",
+      "importance": "major"
+    }
+  ],
+  "foreshadowing_resolutions": [],
+  "character_focus": [
+    "陆天机",
+    "苏婉儿",
+    "张半仙"
+  ],
+  "divination_element": "奇门遁甲",
+  "emotional_arc": "冲突->对抗->危机->化解",
+  "cliffhanger": "神秘的预言"
+}

@@ -1,0 +1,81 @@
+{
+  "chapter_number": 92,
+  "title": "相见",
+  "summary": "第92章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->温情->决心->紧张",
+  "character_focus": [
+    "莫问天",
+    "陆天机",
+    "莫倾城"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "青石镇",
+      "time": "上午",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3882
+    },
+    {
+      "scene_number": 2,
+      "location": "峡谷",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3642
+    },
+    {
+      "scene_number": 3,
+      "location": "西部高原",
+      "time": "黎明",
+      "characters": [
+        "莫问天",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3890
+    },
+    {
+      "scene_number": 4,
+      "location": "神殿",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3934
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展92-1",
+    "情节发展92-2",
+    "情节发展92-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第92章自然收束，为第93章铺垫",
+  "connection_to_next": "铺垫第93章的情节发展"
+}

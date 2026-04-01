@@ -1,0 +1,5 @@
+2026-03-21 01:31:48,744 - QimaoPublisherV2 - INFO - 七猫小说发布Agent v2初始化完成
+2026-03-21 01:31:48,867 - QimaoPublisherV2 - INFO - 已加载 3 个cookies
+2026-03-21 01:31:48,867 - QimaoPublisherV2 - INFO - 打开七猫小说作者平台...
+2026-03-21 01:31:50,383 - QimaoPublisherV2 - INFO - 尝试访问: https://www.qimao.com/author/
+2026-03-21 01:31:55,934 - QimaoPublisherV2 - INFO - 页面截图已保存: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/author_platform_20260321_013155.png

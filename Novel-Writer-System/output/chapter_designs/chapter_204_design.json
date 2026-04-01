@@ -1,0 +1,91 @@
+{
+  "chapter_number": 204,
+  "title": "发展之",
+  "summary": "第204章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->悲伤->恐惧->绝望",
+  "character_focus": [
+    "陆天机",
+    "苏婉儿",
+    "莫问天"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "峡谷",
+      "time": "夜晚",
+      "characters": [
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3136
+    },
+    {
+      "scene_number": 2,
+      "location": "驿站",
+      "time": "夜晚",
+      "characters": [
+        "张半仙",
+        "苏婉儿",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3389
+    },
+    {
+      "scene_number": 3,
+      "location": "省城",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3962
+    },
+    {
+      "scene_number": 4,
+      "location": "冰川",
+      "time": "上午",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3635
+    },
+    {
+      "scene_number": 5,
+      "location": "车站",
+      "time": "下午",
+      "characters": [
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3317
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展204-1",
+    "情节发展204-2",
+    "情节发展204-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第204章自然收束，为第205章铺垫",
+  "connection_to_next": "铺垫第205章的情节发展"
+}

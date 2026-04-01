@@ -1,0 +1,90 @@
+{
+  "chapter_number": 73,
+  "title": "重伤变",
+  "summary": "第73章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->希望->决心->恐惧",
+  "character_focus": [
+    "张半仙",
+    "陆天机"
+  ],
+  "divination_element": "偷天诀",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "秘境",
+      "time": "深夜",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3235
+    },
+    {
+      "scene_number": 2,
+      "location": "密林",
+      "time": "午夜",
+      "characters": [
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3349
+    },
+    {
+      "scene_number": 3,
+      "location": "医院",
+      "time": "中午",
+      "characters": [
+        "张半仙",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3555
+    },
+    {
+      "scene_number": 4,
+      "location": "苏婉儿住处",
+      "time": "黎明",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3447
+    },
+    {
+      "scene_number": 5,
+      "location": "峡谷",
+      "time": "黄昏",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3666
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展73-1",
+    "情节发展73-2",
+    "情节发展73-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第73章自然收束，为第74章铺垫",
+  "connection_to_next": "铺垫第74章的情节发展"
+}

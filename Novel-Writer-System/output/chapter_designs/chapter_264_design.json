@@ -1,0 +1,80 @@
+{
+  "chapter_number": 264,
+  "title": "阁主之",
+  "summary": "第264章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->希望->决心->愤怒",
+  "character_focus": [
+    "苏婉儿",
+    "陆天机",
+    "莫问天"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "逆天阁密室",
+      "time": "下午",
+      "characters": [
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3133
+    },
+    {
+      "scene_number": 2,
+      "location": "古城",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3651
+    },
+    {
+      "scene_number": 3,
+      "location": "祭坛",
+      "time": "黎明",
+      "characters": [
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3678
+    },
+    {
+      "scene_number": 4,
+      "location": "秘境",
+      "time": "夜晚",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3521
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "陆天机感觉有人在暗中跟踪",
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "张半仙欲言又止，似乎知道更多秘密"
+  ],
+  "plot_points": [
+    "情节发展264-1",
+    "情节发展264-2",
+    "情节发展264-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第264章自然收束，为第265章铺垫",
+  "connection_to_next": "铺垫第265章的情节发展"
+}

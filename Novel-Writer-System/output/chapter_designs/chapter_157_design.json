@@ -1,0 +1,96 @@
+{
+  "chapter_number": 157,
+  "title": "准备战",
+  "summary": "第157章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->温情->决心->震惊",
+  "character_focus": [
+    "莫倾城",
+    "陆天机",
+    "逆天阁杀手",
+    "莫问天"
+  ],
+  "divination_element": "风水堪舆",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "山洞",
+      "time": "黎明",
+      "characters": [
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3886
+    },
+    {
+      "scene_number": 2,
+      "location": "天机阁旧址",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3532
+    },
+    {
+      "scene_number": 3,
+      "location": "沙漠",
+      "time": "黎明",
+      "characters": [
+        "莫倾城",
+        "苏婉儿",
+        "逆天阁杀手",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3838
+    },
+    {
+      "scene_number": 4,
+      "location": "峡谷",
+      "time": "傍晚",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3746
+    },
+    {
+      "scene_number": 5,
+      "location": "省城",
+      "time": "中午",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "莫倾城"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3910
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "天机眼看到了一个模糊的未来画面",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展157-1",
+    "情节发展157-2",
+    "情节发展157-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第157章自然收束，为第158章铺垫",
+  "connection_to_next": "铺垫第158章的情节发展"
+}

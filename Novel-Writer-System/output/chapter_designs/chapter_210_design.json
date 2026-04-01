@@ -1,0 +1,70 @@
+{
+  "chapter_number": 210,
+  "title": "莫问天缘",
+  "summary": "第210章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->震惊->紧张->恐惧",
+  "character_focus": [
+    "陆天机",
+    "逆天阁杀手",
+    "莫问天",
+    "莫倾城"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "陆天机住处",
+      "time": "下午",
+      "characters": [
+        "逆天阁杀手",
+        "张半仙",
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3396
+    },
+    {
+      "scene_number": 2,
+      "location": "苏婉儿住处",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "逆天阁杀手",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3588
+    },
+    {
+      "scene_number": 3,
+      "location": "青石镇",
+      "time": "午夜",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3949
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "一只乌鸦一直在跟着他们",
+    "玉佩上的符文似乎隐藏着更深的秘密"
+  ],
+  "plot_points": [
+    "情节发展210-1",
+    "情节发展210-2",
+    "情节发展210-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第210章自然收束，为第211章铺垫",
+  "connection_to_next": "铺垫第211章的情节发展"
+}

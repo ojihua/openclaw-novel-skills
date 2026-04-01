@@ -1,0 +1,4 @@
+2026-03-21 01:28:24,402 - QimaoPublisher - INFO - 七猫小说发布Agent初始化完成
+2026-03-21 01:28:24,402 - QimaoPublisher - INFO - 已加载 3 个cookies
+2026-03-21 01:28:24,402 - QimaoPublisher - INFO - 获取小说列表...
+2026-03-21 01:28:24,469 - QimaoPublisher - ERROR - 获取小说列表失败: HTTPSConnectionPool(host='author.qimao.com', port=443): Max retries exceeded with url: /api/author/books (Caused by NameResolutionError("HTTPSConnection(host='author.qimao.com', port=443): Failed to resolve 'author.qimao.com' ([Errno -2] Name or service not known)"))

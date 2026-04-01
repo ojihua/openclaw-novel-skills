@@ -1,0 +1,66 @@
+{
+  "chapter_number": 186,
+  "title": "胜利",
+  "summary": "第186章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->悬疑->温情->希望",
+  "character_focus": [
+    "陆天机",
+    "苏婉儿"
+  ],
+  "divination_element": "奇门遁甲",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "逆天阁密室",
+      "time": "黎明",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3680
+    },
+    {
+      "scene_number": 2,
+      "location": "瀑布",
+      "time": "上午",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3442
+    },
+    {
+      "scene_number": 3,
+      "location": "古城",
+      "time": "中午",
+      "characters": [
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3914
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "陆天机感觉有人在暗中跟踪"
+  ],
+  "plot_points": [
+    "情节发展186-1",
+    "情节发展186-2",
+    "情节发展186-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第186章自然收束，为第187章铺垫",
+  "connection_to_next": "铺垫第187章的情节发展"
+}

@@ -1,0 +1,82 @@
+{
+  "chapter_number": 282,
+  "title": "成婚缘",
+  "summary": "第282章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->震惊->决心->悬疑",
+  "character_focus": [
+    "莫问天",
+    "张半仙",
+    "陆天机",
+    "莫倾城"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "青石镇",
+      "time": "傍晚",
+      "characters": [
+        "逆天阁杀手",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3571
+    },
+    {
+      "scene_number": 2,
+      "location": "神殿",
+      "time": "清晨",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "苏婉儿",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3345
+    },
+    {
+      "scene_number": 3,
+      "location": "省城",
+      "time": "下午",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "逆天阁杀手"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3904
+    },
+    {
+      "scene_number": 4,
+      "location": "山洞",
+      "time": "黄昏",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "张半仙",
+        "逆天阁杀手"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3574
+    }
+  ],
+  "foreshadowing_setups": [
+    "天空中的云彩形成了奇怪的图案",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展282-1",
+    "情节发展282-2",
+    "情节发展282-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第282章自然收束，为第283章铺垫",
+  "connection_to_next": "铺垫第283章的情节发展"
+}

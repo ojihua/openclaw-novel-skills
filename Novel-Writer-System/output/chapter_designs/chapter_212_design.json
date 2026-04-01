@@ -1,0 +1,68 @@
+{
+  "chapter_number": 212,
+  "title": "感情秘",
+  "summary": "第212章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "悬疑->温情->希望->紧张",
+  "character_focus": [
+    "莫问天",
+    "苏婉儿",
+    "张半仙",
+    "莫倾城"
+  ],
+  "divination_element": "天机眼",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "张半仙住处",
+      "time": "清晨",
+      "characters": [
+        "苏婉儿",
+        "逆天阁杀手",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3688
+    },
+    {
+      "scene_number": 2,
+      "location": "湖泊",
+      "time": "夜晚",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3180
+    },
+    {
+      "scene_number": 3,
+      "location": "逆天阁密室",
+      "time": "傍晚",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3822
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "陆天机感觉有人在暗中跟踪"
+  ],
+  "plot_points": [
+    "情节发展212-1",
+    "情节发展212-2",
+    "情节发展212-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第212章自然收束，为第213章铺垫",
+  "connection_to_next": "铺垫第213章的情节发展"
+}

@@ -1,0 +1,93 @@
+{
+  "chapter_number": 189,
+  "title": "昆仑之巅",
+  "summary": "第189章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->愤怒->恐惧->悲伤",
+  "character_focus": [
+    "逆天阁杀手",
+    "陆天机",
+    "莫问天"
+  ],
+  "divination_element": "偷天诀",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "神殿",
+      "time": "上午",
+      "characters": [
+        "逆天阁杀手",
+        "张半仙",
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3288
+    },
+    {
+      "scene_number": 2,
+      "location": "青石镇",
+      "time": "黎明",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "逆天阁杀手",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3687
+    },
+    {
+      "scene_number": 3,
+      "location": "逆天阁密室",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3015
+    },
+    {
+      "scene_number": 4,
+      "location": "西部高原",
+      "time": "夜晚",
+      "characters": [
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3268
+    },
+    {
+      "scene_number": 5,
+      "location": "苏婉儿住处",
+      "time": "中午",
+      "characters": [
+        "张半仙",
+        "莫倾城",
+        "逆天阁杀手"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3205
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "某个路人的眼神让陆天机感到不安",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展189-1",
+    "情节发展189-2",
+    "情节发展189-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第189章自然收束，为第190章铺垫",
+  "connection_to_next": "铺垫第190章的情节发展"
+}

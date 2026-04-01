@@ -1,0 +1,78 @@
+{
+  "chapter_number": 242,
+  "title": "余孽",
+  "summary": "第242章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "愤怒->恐惧->悬疑->震惊",
+  "character_focus": [
+    "逆天阁杀手",
+    "莫问天",
+    "张半仙",
+    "苏婉儿"
+  ],
+  "divination_element": "六壬神课",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "省城",
+      "time": "夜晚",
+      "characters": [
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3841
+    },
+    {
+      "scene_number": 2,
+      "location": "悬崖",
+      "time": "清晨",
+      "characters": [
+        "张半仙",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3450
+    },
+    {
+      "scene_number": 3,
+      "location": "青石镇",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3215
+    },
+    {
+      "scene_number": 4,
+      "location": "莫问天密室",
+      "time": "上午",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3955
+    }
+  ],
+  "foreshadowing_setups": [
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展242-1",
+    "情节发展242-2",
+    "情节发展242-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第242章自然收束，为第243章铺垫",
+  "connection_to_next": "铺垫第243章的情节发展"
+}

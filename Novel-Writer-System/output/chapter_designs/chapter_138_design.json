@@ -1,0 +1,96 @@
+{
+  "chapter_number": 138,
+  "title": "决战",
+  "summary": "第138章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "愤怒->紧张->绝望->悬疑",
+  "character_focus": [
+    "莫倾城",
+    "逆天阁杀手",
+    "张半仙",
+    "莫问天"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "街道",
+      "time": "黎明",
+      "characters": [
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3145
+    },
+    {
+      "scene_number": 2,
+      "location": "逆天阁密室",
+      "time": "清晨",
+      "characters": [
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3848
+    },
+    {
+      "scene_number": 3,
+      "location": "驿站",
+      "time": "夜晚",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机",
+        "莫问天",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3357
+    },
+    {
+      "scene_number": 4,
+      "location": "古城",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3876
+    },
+    {
+      "scene_number": 5,
+      "location": "祭坛",
+      "time": "深夜",
+      "characters": [
+        "逆天阁杀手",
+        "莫问天",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3752
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展138-1",
+    "情节发展138-2",
+    "情节发展138-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第138章自然收束，为第139章铺垫",
+  "connection_to_next": "铺垫第139章的情节发展"
+}

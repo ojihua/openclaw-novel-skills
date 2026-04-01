@@ -1,0 +1,432 @@
+{
+  "title": "天机秘录",
+  "genre": "算命悬疑",
+  "total_chapters": 300,
+  "summary": "《天机秘录》讲述了天机阁传人陆天机觉醒天机眼后，调查离奇命案，逐渐揭开身世之谜的故事。他发现杀父母的仇人竟是自己的舅舅莫问天，在正邪对决中，他不仅要面对强大的敌人，还要面对命运的选择。最终，他化解了正邪之争，守护了天下苍生，成为一代宗师。",
+  "themes": [
+    "命运与选择",
+    "正邪之辨",
+    "亲情与仇恨",
+    "成长与责任"
+  ],
+  "tone": "悬疑紧张，情感深沉，正邪对立激烈",
+  "arcs": [
+    {
+      "name": "觉醒篇",
+      "start_chapter": 1,
+      "end_chapter": 20,
+      "summary": "陆天机觉醒天机眼，开始调查离奇命案，逐渐接触算命世界",
+      "key_events": [
+        "第1章：觉醒天机眼",
+        "第5章：首次使用紫微斗数破案",
+        "第10章：遇到苏婉儿",
+        "第15章：发现父母死亡线索",
+        "第20章：得知逆天阁存在"
+      ]
+    },
+    {
+      "name": "身世篇",
+      "start_chapter": 21,
+      "end_chapter": 50,
+      "summary": "调查身世之谜，发现莫问天是杀父母凶手，也是自己的舅舅",
+      "key_events": [
+        "第25章：找到父母遗物",
+        "第30章：得知莫问天身份",
+        "第35章：与莫问天首次交锋",
+        "第40章：张半仙透露往事",
+        "第45章：得知莫倾城是自己母亲",
+        "第50章：身世真相大白"
+      ]
+    },
+    {
+      "name": "对决篇",
+      "start_chapter": 51,
+      "end_chapter": 80,
+      "summary": "与莫问天多次交锋，最终将其感化并镇压",
+      "key_events": [
+        "第55章：天机阁被袭",
+        "第60章：苏婉儿身世线索",
+        "第65章：正邪大战爆发",
+        "第70章：陆天机重伤",
+        "第75章：领悟新的天机术",
+        "第80章：感化莫问天，将其镇压"
+      ]
+    },
+    {
+      "name": "重建篇",
+      "start_chapter": 81,
+      "end_chapter": 110,
+      "summary": "重建天机阁，处理日常妖魔事件，同时调查新的威胁",
+      "key_events": [
+        "第85章：天机阁重建完成",
+        "第90章：收徒传艺",
+        "第95章：发现昆仑山异常",
+        "第100章：血魔出现",
+        "第105章：玄清求助",
+        "第110章：前往昆仑山"
+      ]
+    },
+    {
+      "name": "昆仑篇",
+      "start_chapter": 111,
+      "end_chapter": 140,
+      "summary": "昆仑山封印松动，血魔企图释放饕餮，最终伏诛",
+      "key_events": [
+        "第115章：抵达昆仑山",
+        "第120章：了解封印历史",
+        "第125章：与血魔激战",
+        "第130章：封印被破坏",
+        "第135章：寻找补天石",
+        "第140章：玄清牺牲封印饕餮"
+      ]
+    },
+    {
+      "name": "蓬莱篇",
+      "start_chapter": 141,
+      "end_chapter": 170,
+      "summary": "前往蓬莱仙岛寻找补天石，发现蓬莱子的阴谋",
+      "key_events": [
+        "第145章：前往蓬莱仙岛",
+        "第150章：遇到九头蛇",
+        "第155章：获得补天石",
+        "第160章：发现蓬莱子有问题",
+        "第165章：揭露蓬莱子阴谋",
+        "第170章：与蓬莱子对峙"
+      ]
+    },
+    {
+      "name": "真相篇",
+      "start_chapter": 171,
+      "end_chapter": 200,
+      "summary": "揭开蓬莱子的真实目的，发现更大的阴谋",
+      "key_events": [
+        "第175章：蓬莱子的过去",
+        "第180章：永生之秘",
+        "第185章：陆天机陷入危机",
+        "第190章：苏婉儿突破",
+        "第195章：联手对抗蓬莱子",
+        "第200章：蓬莱子伏诛"
+      ]
+    },
+    {
+      "name": "终局篇",
+      "start_chapter": 201,
+      "end_chapter": 300,
+      "summary": "最终决战，守护天下苍生，陆天机成为一代宗师",
+      "key_events": [
+        "第210章：新的威胁出现",
+        "第230章：集结正道力量",
+        "第250章：最终大战爆发",
+        "第270章：牺牲与救赎",
+        "第290章：重建秩序",
+        "第300章：新的开始"
+      ]
+    }
+  ],
+  "foreshadowings": [
+    {
+      "id": "FS001",
+      "setup_chapter": 3,
+      "setup_description": "陆天机发现玉佩上的纹路似乎隐藏着什么",
+      "resolution_chapter": 45,
+      "resolution_description": "玉佩纹路是莫倾城留下的线索，指向莫问天",
+      "importance": "major"
+    },
+    {
+      "id": "FS002",
+      "setup_chapter": 8,
+      "setup_description": "苏婉儿提到父亲失踪前提到过'天机'二字",
+      "resolution_chapter": 85,
+      "resolution_description": "苏婉儿父亲曾是天机阁弟子，知道陆天机身世",
+      "importance": "major"
+    },
+    {
+      "id": "FS003",
+      "setup_chapter": 15,
+      "setup_description": "张半仙看着陆天机欲言又止",
+      "resolution_chapter": 40,
+      "resolution_description": "张半仙知道陆天机父母死亡真相，但不敢说",
+      "importance": "major"
+    },
+    {
+      "id": "FS004",
+      "setup_chapter": 25,
+      "setup_description": "莫问天看到陆天机的眼睛时愣了一下",
+      "resolution_chapter": 50,
+      "resolution_description": "莫问天发现陆天机眼睛像妹妹莫倾城",
+      "importance": "major"
+    },
+    {
+      "id": "FS005",
+      "setup_chapter": 55,
+      "setup_description": "天机阁地下传来奇怪的震动",
+      "resolution_chapter": 120,
+      "resolution_description": "地下封印着上古妖魔，与昆仑山封印相连",
+      "importance": "major"
+    },
+    {
+      "id": "FS006",
+      "setup_chapter": 95,
+      "setup_description": "玄清提到封印需要'特殊血脉'才能加固",
+      "resolution_chapter": 180,
+      "resolution_description": "陆天机身负天机阁和逆天阁双重血脉，是加固封印的关键",
+      "importance": "major"
+    },
+    {
+      "id": "FS007",
+      "setup_chapter": 125,
+      "setup_description": "蓬莱子给补天石时眼神闪烁",
+      "resolution_chapter": 160,
+      "resolution_description": "补天石被动了手脚，会削弱陆天机",
+      "importance": "major"
+    },
+    {
+      "id": "FS008",
+      "setup_chapter": 145,
+      "setup_description": "九头蛇说'你也被利用了'",
+      "resolution_chapter": 165,
+      "resolution_description": "蓬莱子利用陆天机收集妖兽精气",
+      "importance": "major"
+    },
+    {
+      "id": "FS010",
+      "setup_chapter": 10,
+      "setup_description": "第10章设置的次要伏笔",
+      "resolution_chapter": 30,
+      "resolution_description": "第30章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS020",
+      "setup_chapter": 20,
+      "setup_description": "第20章设置的次要伏笔",
+      "resolution_chapter": 40,
+      "resolution_description": "第40章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS030",
+      "setup_chapter": 30,
+      "setup_description": "第30章设置的次要伏笔",
+      "resolution_chapter": 50,
+      "resolution_description": "第50章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS040",
+      "setup_chapter": 40,
+      "setup_description": "第40章设置的次要伏笔",
+      "resolution_chapter": 60,
+      "resolution_description": "第60章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS050",
+      "setup_chapter": 50,
+      "setup_description": "第50章设置的次要伏笔",
+      "resolution_chapter": 70,
+      "resolution_description": "第70章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS060",
+      "setup_chapter": 60,
+      "setup_description": "第60章设置的次要伏笔",
+      "resolution_chapter": 80,
+      "resolution_description": "第80章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS070",
+      "setup_chapter": 70,
+      "setup_description": "第70章设置的次要伏笔",
+      "resolution_chapter": 90,
+      "resolution_description": "第90章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS080",
+      "setup_chapter": 80,
+      "setup_description": "第80章设置的次要伏笔",
+      "resolution_chapter": 100,
+      "resolution_description": "第100章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS090",
+      "setup_chapter": 90,
+      "setup_description": "第90章设置的次要伏笔",
+      "resolution_chapter": 110,
+      "resolution_description": "第110章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS100",
+      "setup_chapter": 100,
+      "setup_description": "第100章设置的次要伏笔",
+      "resolution_chapter": 120,
+      "resolution_description": "第120章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS110",
+      "setup_chapter": 110,
+      "setup_description": "第110章设置的次要伏笔",
+      "resolution_chapter": 130,
+      "resolution_description": "第130章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS120",
+      "setup_chapter": 120,
+      "setup_description": "第120章设置的次要伏笔",
+      "resolution_chapter": 140,
+      "resolution_description": "第140章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS130",
+      "setup_chapter": 130,
+      "setup_description": "第130章设置的次要伏笔",
+      "resolution_chapter": 150,
+      "resolution_description": "第150章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS140",
+      "setup_chapter": 140,
+      "setup_description": "第140章设置的次要伏笔",
+      "resolution_chapter": 160,
+      "resolution_description": "第160章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS150",
+      "setup_chapter": 150,
+      "setup_description": "第150章设置的次要伏笔",
+      "resolution_chapter": 170,
+      "resolution_description": "第170章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS160",
+      "setup_chapter": 160,
+      "setup_description": "第160章设置的次要伏笔",
+      "resolution_chapter": 180,
+      "resolution_description": "第180章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS170",
+      "setup_chapter": 170,
+      "setup_description": "第170章设置的次要伏笔",
+      "resolution_chapter": 190,
+      "resolution_description": "第190章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS180",
+      "setup_chapter": 180,
+      "setup_description": "第180章设置的次要伏笔",
+      "resolution_chapter": 200,
+      "resolution_description": "第200章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS190",
+      "setup_chapter": 190,
+      "setup_description": "第190章设置的次要伏笔",
+      "resolution_chapter": 210,
+      "resolution_description": "第210章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS200",
+      "setup_chapter": 200,
+      "setup_description": "第200章设置的次要伏笔",
+      "resolution_chapter": 220,
+      "resolution_description": "第220章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS210",
+      "setup_chapter": 210,
+      "setup_description": "第210章设置的次要伏笔",
+      "resolution_chapter": 230,
+      "resolution_description": "第230章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS220",
+      "setup_chapter": 220,
+      "setup_description": "第220章设置的次要伏笔",
+      "resolution_chapter": 240,
+      "resolution_description": "第240章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS230",
+      "setup_chapter": 230,
+      "setup_description": "第230章设置的次要伏笔",
+      "resolution_chapter": 250,
+      "resolution_description": "第250章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS240",
+      "setup_chapter": 240,
+      "setup_description": "第240章设置的次要伏笔",
+      "resolution_chapter": 260,
+      "resolution_description": "第260章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS250",
+      "setup_chapter": 250,
+      "setup_description": "第250章设置的次要伏笔",
+      "resolution_chapter": 270,
+      "resolution_description": "第270章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS260",
+      "setup_chapter": 260,
+      "setup_description": "第260章设置的次要伏笔",
+      "resolution_chapter": 280,
+      "resolution_description": "第280章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS270",
+      "setup_chapter": 270,
+      "setup_description": "第270章设置的次要伏笔",
+      "resolution_chapter": 290,
+      "resolution_description": "第290章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS280",
+      "setup_chapter": 280,
+      "setup_description": "第280章设置的次要伏笔",
+      "resolution_chapter": 300,
+      "resolution_description": "第300章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS290",
+      "setup_chapter": 290,
+      "setup_description": "第290章设置的次要伏笔",
+      "resolution_chapter": 300,
+      "resolution_description": "第300章回收",
+      "importance": "minor"
+    },
+    {
+      "id": "FS300",
+      "setup_chapter": 300,
+      "setup_description": "第300章设置的次要伏笔",
+      "resolution_chapter": 300,
+      "resolution_description": "第300章回收",
+      "importance": "minor"
+    }
+  ]
+}

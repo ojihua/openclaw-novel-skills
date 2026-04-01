@@ -1,0 +1,92 @@
+{
+  "chapter_number": 293,
+  "title": "使命局",
+  "summary": "第293章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->希望->恐惧->悬疑",
+  "character_focus": [
+    "张半仙",
+    "苏婉儿",
+    "莫倾城",
+    "莫问天"
+  ],
+  "divination_element": "面相手相",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "酒楼",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3900
+    },
+    {
+      "scene_number": 2,
+      "location": "禁地",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3856
+    },
+    {
+      "scene_number": 3,
+      "location": "客栈",
+      "time": "黎明",
+      "characters": [
+        "张半仙",
+        "逆天阁杀手"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3416
+    },
+    {
+      "scene_number": 4,
+      "location": "陆天机住处",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "逆天阁杀手",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3257
+    },
+    {
+      "scene_number": 5,
+      "location": "警局",
+      "time": "清晨",
+      "characters": [
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3500
+    }
+  ],
+  "foreshadowing_setups": [
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "张半仙欲言又止，似乎知道更多秘密"
+  ],
+  "plot_points": [
+    "情节发展293-1",
+    "情节发展293-2",
+    "情节发展293-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第293章自然收束，为第294章铺垫",
+  "connection_to_next": "铺垫第294章的情节发展"
+}

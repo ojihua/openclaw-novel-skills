@@ -1,0 +1,69 @@
+{
+  "chapter_number": 205,
+  "title": "莫问天录",
+  "summary": "第205章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "愤怒->绝望->恐惧->悬疑",
+  "character_focus": [
+    "张半仙",
+    "莫问天",
+    "莫倾城",
+    "苏婉儿"
+  ],
+  "divination_element": "河洛理数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "驿站",
+      "time": "清晨",
+      "characters": [
+        "逆天阁杀手",
+        "莫问天",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3076
+    },
+    {
+      "scene_number": 2,
+      "location": "天机阁旧址",
+      "time": "下午",
+      "characters": [
+        "逆天阁杀手",
+        "莫问天",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3767
+    },
+    {
+      "scene_number": 3,
+      "location": "峡谷",
+      "time": "下午",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3989
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展205-1",
+    "情节发展205-2",
+    "情节发展205-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第205章自然收束，为第206章铺垫",
+  "connection_to_next": "铺垫第206章的情节发展"
+}

@@ -1,0 +1,67 @@
+{
+  "chapter_number": 51,
+  "title": "重伤诀",
+  "summary": "第51章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->决心->希望->温情",
+  "character_focus": [
+    "苏婉儿",
+    "陆天机",
+    "莫问天",
+    "莫倾城"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "昆仑山顶",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3400
+    },
+    {
+      "scene_number": 2,
+      "location": "昆仑山脚",
+      "time": "夜晚",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3307
+    },
+    {
+      "scene_number": 3,
+      "location": "瀑布",
+      "time": "清晨",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3875
+    }
+  ],
+  "foreshadowing_setups": [
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "玉佩上的符文似乎隐藏着更深的秘密"
+  ],
+  "plot_points": [
+    "情节发展51-1",
+    "情节发展51-2",
+    "情节发展51-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第51章自然收束，为第52章铺垫",
+  "connection_to_next": "铺垫第52章的情节发展"
+}

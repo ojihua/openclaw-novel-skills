@@ -1,0 +1,71 @@
+{
+  "chapter_number": 43,
+  "title": "复仇战",
+  "summary": "第43章，属于身世篇，主题是真相与抉择",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->愤怒->恐惧->绝望",
+  "character_focus": [
+    "莫问天",
+    "陆天机",
+    "张半仙",
+    "苏婉儿"
+  ],
+  "divination_element": "称骨算命",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "废墟",
+      "time": "午夜",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "苏婉儿",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3054
+    },
+    {
+      "scene_number": 2,
+      "location": "客栈",
+      "time": "上午",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3543
+    },
+    {
+      "scene_number": 3,
+      "location": "昆仑山顶",
+      "time": "夜晚",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3903
+    }
+  ],
+  "foreshadowing_setups": [
+    "天空中的云彩形成了奇怪的图案",
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展43-1",
+    "情节发展43-2",
+    "情节发展43-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第43章自然收束，为第44章铺垫",
+  "connection_to_next": "铺垫第44章的情节发展"
+}

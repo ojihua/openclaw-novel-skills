@@ -1,0 +1,63 @@
+{
+  "chapter_number": 42,
+  "title": "往事迷",
+  "summary": "第42章，属于身世篇，主题是真相与抉择",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->震惊->决心->悲伤",
+  "character_focus": [
+    "张半仙",
+    "苏婉儿"
+  ],
+  "divination_element": "风水堪舆",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "禁地",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3117
+    },
+    {
+      "scene_number": 2,
+      "location": "祭坛",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3709
+    },
+    {
+      "scene_number": 3,
+      "location": "客栈",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3986
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展42-1",
+    "情节发展42-2",
+    "情节发展42-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第42章自然收束，为第43章铺垫",
+  "connection_to_next": "铺垫第43章的情节发展"
+}

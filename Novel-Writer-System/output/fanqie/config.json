@@ -1,0 +1,30 @@
+{
+  "title": "打脸：废材逆袭",
+  "genre": "废材逆袭",
+  "target_word_count": 50000,
+  "chapter_count": 25,
+  "words_per_chapter": 2000,
+  "main_characters": [
+    {
+      "name": "主角",
+      "description": "主角，能力出众"
+    },
+    {
+      "name": "配角",
+      "description": "重要配角"
+    }
+  ],
+  "plot_outline": [
+    "第一章：故事开始，主角登场",
+    "第二章：遭遇挑战，展现能力",
+    "第三章：克服困难，获得成长"
+  ],
+  "style": "轻松、甜宠、情感细腻",
+  "tone": "温馨、治愈",
+  "keywords": [
+    "甜",
+    "宠",
+    "撩",
+    "心动"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "chapter_number": 69,
+  "title": "战斗录",
+  "summary": "第69章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->决心->愤怒->绝望",
+  "character_focus": [
+    "莫倾城",
+    "莫问天"
+  ],
+  "divination_element": "太乙神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "禁地",
+      "time": "傍晚",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3858
+    },
+    {
+      "scene_number": 2,
+      "location": "车站",
+      "time": "傍晚",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3331
+    },
+    {
+      "scene_number": 3,
+      "location": "昆仑山脚",
+      "time": "黄昏",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3730
+    },
+    {
+      "scene_number": 4,
+      "location": "峡谷",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3524
+    },
+    {
+      "scene_number": 5,
+      "location": "沙漠",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3329
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展69-1",
+    "情节发展69-2",
+    "情节发展69-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第69章自然收束，为第70章铺垫",
+  "connection_to_next": "铺垫第70章的情节发展"
+}

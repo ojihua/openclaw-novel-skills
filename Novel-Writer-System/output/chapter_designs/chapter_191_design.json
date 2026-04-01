@@ -1,0 +1,82 @@
+{
+  "chapter_number": 191,
+  "title": "昆仑之巅录",
+  "summary": "第191章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->决心->愤怒->震惊",
+  "character_focus": [
+    "莫倾城",
+    "逆天阁杀手",
+    "苏婉儿",
+    "张半仙"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "西部高原",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "逆天阁杀手",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3535
+    },
+    {
+      "scene_number": 2,
+      "location": "戈壁",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "莫倾城",
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3199
+    },
+    {
+      "scene_number": 3,
+      "location": "码头",
+      "time": "夜晚",
+      "characters": [
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3669
+    },
+    {
+      "scene_number": 4,
+      "location": "禁地",
+      "time": "夜晚",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "逆天阁杀手"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3455
+    }
+  ],
+  "foreshadowing_setups": [
+    "一只乌鸦一直在跟着他们",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展191-1",
+    "情节发展191-2",
+    "情节发展191-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第191章自然收束，为第192章铺垫",
+  "connection_to_next": "铺垫第192章的情节发展"
+}

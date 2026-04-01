@@ -1,0 +1,96 @@
+{
+  "chapter_number": 32,
+  "title": "身世秘",
+  "summary": "第32章，属于身世篇，主题是真相与抉择",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->悬疑->震惊->紧张",
+  "character_focus": [
+    "张半仙",
+    "陆天机",
+    "莫问天",
+    "苏婉儿"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "昆仑山腰",
+      "time": "中午",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3743
+    },
+    {
+      "scene_number": 2,
+      "location": "苏婉儿住处",
+      "time": "黄昏",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3126
+    },
+    {
+      "scene_number": 3,
+      "location": "湖泊",
+      "time": "中午",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3238
+    },
+    {
+      "scene_number": 4,
+      "location": "秘境",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3096
+    },
+    {
+      "scene_number": 5,
+      "location": "神殿",
+      "time": "午夜",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3307
+    }
+  ],
+  "foreshadowing_setups": [
+    "陆天机感觉有人在暗中跟踪",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展32-1",
+    "情节发展32-2",
+    "情节发展32-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第32章自然收束，为第33章铺垫",
+  "connection_to_next": "铺垫第33章的情节发展"
+}

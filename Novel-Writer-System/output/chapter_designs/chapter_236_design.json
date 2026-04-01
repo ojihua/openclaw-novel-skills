@@ -1,0 +1,93 @@
+{
+  "chapter_number": 236,
+  "title": "感情之",
+  "summary": "第236章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->愤怒->温情->恐惧",
+  "character_focus": [
+    "逆天阁杀手",
+    "苏婉儿",
+    "莫倾城"
+  ],
+  "divination_element": "逆天诀",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "驿站",
+      "time": "傍晚",
+      "characters": [
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3538
+    },
+    {
+      "scene_number": 2,
+      "location": "祭坛",
+      "time": "中午",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3263
+    },
+    {
+      "scene_number": 3,
+      "location": "秘境",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3912
+    },
+    {
+      "scene_number": 4,
+      "location": "冰川",
+      "time": "深夜",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3298
+    },
+    {
+      "scene_number": 5,
+      "location": "西部高原",
+      "time": "夜晚",
+      "characters": [
+        "莫倾城",
+        "苏婉儿",
+        "张半仙",
+        "逆天阁杀手"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3416
+    }
+  ],
+  "foreshadowing_setups": [
+    "一只乌鸦一直在跟着他们",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展236-1",
+    "情节发展236-2",
+    "情节发展236-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第236章自然收束，为第237章铺垫",
+  "connection_to_next": "铺垫第237章的情节发展"
+}

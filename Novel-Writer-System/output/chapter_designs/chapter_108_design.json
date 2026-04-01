@@ -1,0 +1,71 @@
+{
+  "chapter_number": 108,
+  "title": "秘境",
+  "summary": "第108章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->恐惧->希望->决心",
+  "character_focus": [
+    "莫倾城",
+    "苏婉儿",
+    "陆天机",
+    "张半仙"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "祭坛",
+      "time": "上午",
+      "characters": [
+        "莫倾城",
+        "张半仙",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3447
+    },
+    {
+      "scene_number": 2,
+      "location": "昆仑山腰",
+      "time": "深夜",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3730
+    },
+    {
+      "scene_number": 3,
+      "location": "省城",
+      "time": "下午",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3103
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "一只乌鸦一直在跟着他们",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展108-1",
+    "情节发展108-2",
+    "情节发展108-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第108章自然收束，为第109章铺垫",
+  "connection_to_next": "铺垫第109章的情节发展"
+}

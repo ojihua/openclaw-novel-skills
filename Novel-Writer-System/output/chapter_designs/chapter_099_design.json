@@ -1,0 +1,80 @@
+{
+  "chapter_number": 99,
+  "title": "领悟录",
+  "summary": "第99章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->恐惧->震惊->愤怒",
+  "character_focus": [
+    "莫问天",
+    "苏婉儿",
+    "陆天机"
+  ],
+  "divination_element": "太乙神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "废墟",
+      "time": "清晨",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3887
+    },
+    {
+      "scene_number": 2,
+      "location": "昆仑山腰",
+      "time": "深夜",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3610
+    },
+    {
+      "scene_number": 3,
+      "location": "张半仙住处",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3889
+    },
+    {
+      "scene_number": 4,
+      "location": "昆仑山顶",
+      "time": "黄昏",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3624
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩在特定时刻会发出微弱的光芒",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "天机眼看到了一个模糊的未来画面",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展99-1",
+    "情节发展99-2",
+    "情节发展99-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第99章自然收束，为第100章铺垫",
+  "connection_to_next": "铺垫第100章的情节发展"
+}

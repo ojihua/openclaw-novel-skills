@@ -1,0 +1,65 @@
+{
+  "chapter_number": 118,
+  "title": "母亲劫",
+  "summary": "第118章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->温情->希望->决心",
+  "character_focus": [
+    "陆天机",
+    "莫问天",
+    "莫倾城"
+  ],
+  "divination_element": "风水堪舆",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "天机阁旧址",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3467
+    },
+    {
+      "scene_number": 2,
+      "location": "神殿",
+      "time": "黄昏",
+      "characters": [
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3449
+    },
+    {
+      "scene_number": 3,
+      "location": "陆天机住处",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3679
+    }
+  ],
+  "foreshadowing_setups": [
+    "天空中的云彩形成了奇怪的图案",
+    "天机眼看到了一个模糊的未来画面",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展118-1",
+    "情节发展118-2",
+    "情节发展118-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第118章自然收束，为第119章铺垫",
+  "connection_to_next": "铺垫第119章的情节发展"
+}

@@ -1,0 +1,76 @@
+{
+  "chapter_number": 271,
+  "title": "永恒",
+  "summary": "第271章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->希望->悬疑->震惊",
+  "character_focus": [
+    "陆天机",
+    "莫倾城"
+  ],
+  "divination_element": "铁板神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "冰川",
+      "time": "下午",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3070
+    },
+    {
+      "scene_number": 2,
+      "location": "沙漠",
+      "time": "午夜",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3555
+    },
+    {
+      "scene_number": 3,
+      "location": "雪山",
+      "time": "上午",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3541
+    },
+    {
+      "scene_number": 4,
+      "location": "酒楼",
+      "time": "中午",
+      "characters": [
+        "逆天阁杀手",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3097
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展271-1",
+    "情节发展271-2",
+    "情节发展271-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第271章自然收束，为第272章铺垫",
+  "connection_to_next": "铺垫第272章的情节发展"
+}

@@ -1,0 +1,67 @@
+{
+  "chapter_number": 156,
+  "title": "混乱缘",
+  "summary": "第156章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->决心->震惊->恐惧",
+  "character_focus": [
+    "陆天机",
+    "莫倾城",
+    "张半仙"
+  ],
+  "divination_element": "风水堪舆",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "逆天阁密室",
+      "time": "深夜",
+      "characters": [
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3436
+    },
+    {
+      "scene_number": 2,
+      "location": "密林",
+      "time": "下午",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3774
+    },
+    {
+      "scene_number": 3,
+      "location": "山洞",
+      "time": "下午",
+      "characters": [
+        "张半仙",
+        "莫倾城",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3182
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "玉佩在特定时刻会发出微弱的光芒"
+  ],
+  "plot_points": [
+    "情节发展156-1",
+    "情节发展156-2",
+    "情节发展156-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第156章自然收束，为第157章铺垫",
+  "connection_to_next": "铺垫第157章的情节发展"
+}

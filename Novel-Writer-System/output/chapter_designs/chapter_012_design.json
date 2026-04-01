@@ -1,0 +1,65 @@
+{
+  "chapter_number": 12,
+  "title": "初遇迷",
+  "summary": "第12章，属于觉醒篇，主题是觉醒与启程",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->温情->悬疑->绝望",
+  "character_focus": [
+    "陆天机",
+    "莫问天",
+    "张半仙"
+  ],
+  "divination_element": "六壬神课",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "酒楼",
+      "time": "黎明",
+      "characters": [
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3375
+    },
+    {
+      "scene_number": 2,
+      "location": "秘境",
+      "time": "夜晚",
+      "characters": [
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3741
+    },
+    {
+      "scene_number": 3,
+      "location": "密林",
+      "time": "黎明",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3628
+    }
+  ],
+  "foreshadowing_setups": [
+    "天空中的云彩形成了奇怪的图案",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展12-1",
+    "情节发展12-2",
+    "情节发展12-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第12章自然收束，为第13章铺垫",
+  "connection_to_next": "铺垫第13章的情节发展"
+}

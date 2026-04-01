@@ -1,0 +1,94 @@
+{
+  "chapter_number": 239,
+  "title": "新生变",
+  "summary": "第239章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->温情->决心->悬疑",
+  "character_focus": [
+    "张半仙",
+    "逆天阁杀手",
+    "苏婉儿",
+    "莫问天"
+  ],
+  "divination_element": "称骨算命",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "莫问天密室",
+      "time": "午夜",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3683
+    },
+    {
+      "scene_number": 2,
+      "location": "医院",
+      "time": "中午",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3291
+    },
+    {
+      "scene_number": 3,
+      "location": "瀑布",
+      "time": "中午",
+      "characters": [
+        "张半仙",
+        "苏婉儿",
+        "莫问天",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3284
+    },
+    {
+      "scene_number": 4,
+      "location": "草原",
+      "time": "黄昏",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3243
+    },
+    {
+      "scene_number": 5,
+      "location": "西部高原",
+      "time": "清晨",
+      "characters": [
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3149
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "一只乌鸦一直在跟着他们",
+    "天机眼看到了一个模糊的未来画面",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展239-1",
+    "情节发展239-2",
+    "情节发展239-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第239章自然收束，为第240章铺垫",
+  "connection_to_next": "铺垫第240章的情节发展"
+}

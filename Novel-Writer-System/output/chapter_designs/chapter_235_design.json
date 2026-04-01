@@ -1,0 +1,66 @@
+{
+  "chapter_number": 235,
+  "title": "新生",
+  "summary": "第235章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "震惊->温情->愤怒->紧张",
+  "character_focus": [
+    "张半仙",
+    "陆天机",
+    "苏婉儿",
+    "莫问天"
+  ],
+  "divination_element": "奇门遁甲",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "戈壁",
+      "time": "午夜",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3026
+    },
+    {
+      "scene_number": 2,
+      "location": "神殿",
+      "time": "午夜",
+      "characters": [
+        "逆天阁杀手",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3581
+    },
+    {
+      "scene_number": 3,
+      "location": "张半仙住处",
+      "time": "傍晚",
+      "characters": [
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3264
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "天机眼看到了一个模糊的未来画面"
+  ],
+  "plot_points": [
+    "情节发展235-1",
+    "情节发展235-2",
+    "情节发展235-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第235章自然收束，为第236章铺垫",
+  "connection_to_next": "铺垫第236章的情节发展"
+}

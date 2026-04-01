@@ -1,0 +1,10 @@
+2026-03-21 01:39:03,389 - QimaoPublisherV3 - INFO - 七猫小说发布Agent v3初始化完成
+2026-03-21 01:39:03,544 - QimaoPublisherV3 - INFO - 已加载 3 个cookies
+2026-03-21 01:39:03,545 - QimaoPublisherV3 - INFO - 打开七猫小说作者平台...
+2026-03-21 01:39:11,314 - QimaoPublisherV3 - INFO - 验证码截图: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/captcha_20260321_013911.png
+2026-03-21 01:39:11,315 - QimaoPublisherV3 - INFO - 尝试解决滑动验证码...
+2026-03-21 01:39:11,344 - QimaoPublisherV3 - INFO - 找到滑块: [class*="slider"]
+2026-03-21 01:39:11,385 - QimaoPublisherV3 - INFO - 开始滑动，距离: 300px
+2026-03-21 01:39:13,939 - QimaoPublisherV3 - INFO - 滑动完成
+2026-03-21 01:39:19,023 - QimaoPublisherV3 - INFO - 页面截图: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/author_20260321_013918.png
+2026-03-21 01:39:19,058 - QimaoPublisherV3 - INFO - 已更新cookies，共 3 个

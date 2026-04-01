@@ -1,0 +1,68 @@
+{
+  "chapter_number": 298,
+  "title": "传艺迷",
+  "summary": "第298章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->绝望->决心->紧张",
+  "character_focus": [
+    "张半仙",
+    "苏婉儿",
+    "陆天机"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "祭坛",
+      "time": "清晨",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3416
+    },
+    {
+      "scene_number": 2,
+      "location": "医院",
+      "time": "黄昏",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3843
+    },
+    {
+      "scene_number": 3,
+      "location": "机场",
+      "time": "上午",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城",
+        "苏婉儿",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3061
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "陆天机感觉有人在暗中跟踪"
+  ],
+  "plot_points": [
+    "情节发展298-1",
+    "情节发展298-2",
+    "情节发展298-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第298章自然收束，为第299章铺垫",
+  "connection_to_next": "铺垫第299章的情节发展"
+}

@@ -1,0 +1,78 @@
+{
+  "chapter_number": 110,
+  "title": "封印战",
+  "summary": "第110章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->紧张->温情->震惊",
+  "character_focus": [
+    "张半仙",
+    "陆天机"
+  ],
+  "divination_element": "六壬神课",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "昆仑山腰",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3370
+    },
+    {
+      "scene_number": 2,
+      "location": "天机阁旧址",
+      "time": "夜晚",
+      "characters": [
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3866
+    },
+    {
+      "scene_number": 3,
+      "location": "湖泊",
+      "time": "午夜",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3160
+    },
+    {
+      "scene_number": 4,
+      "location": "警局",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3819
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "陆天机感觉有人在暗中跟踪"
+  ],
+  "plot_points": [
+    "情节发展110-1",
+    "情节发展110-2",
+    "情节发展110-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第110章自然收束，为第111章铺垫",
+  "connection_to_next": "铺垫第111章的情节发展"
+}

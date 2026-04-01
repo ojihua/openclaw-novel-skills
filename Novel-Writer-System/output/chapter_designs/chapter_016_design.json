@@ -1,0 +1,92 @@
+{
+  "chapter_number": 16,
+  "title": "突破",
+  "summary": "第16章，属于觉醒篇，主题是觉醒与启程",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->悬疑->悲伤->绝望",
+  "character_focus": [
+    "苏婉儿",
+    "陆天机",
+    "张半仙",
+    "莫问天"
+  ],
+  "divination_element": "偷天诀",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "密林",
+      "time": "午夜",
+      "characters": [
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3307
+    },
+    {
+      "scene_number": 2,
+      "location": "客栈",
+      "time": "黄昏",
+      "characters": [
+        "张半仙",
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3863
+    },
+    {
+      "scene_number": 3,
+      "location": "陆天机住处",
+      "time": "深夜",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3851
+    },
+    {
+      "scene_number": 4,
+      "location": "张半仙住处",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3959
+    },
+    {
+      "scene_number": 5,
+      "location": "秘境",
+      "time": "傍晚",
+      "characters": [
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3021
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "玉佩上的符文似乎隐藏着更深的秘密"
+  ],
+  "plot_points": [
+    "情节发展16-1",
+    "情节发展16-2",
+    "情节发展16-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第16章自然收束，为第17章铺垫",
+  "connection_to_next": "铺垫第17章的情节发展"
+}

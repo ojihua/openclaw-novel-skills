@@ -1,0 +1,73 @@
+{
+  "chapter_number": 1,
+  "title": "天机阁传人",
+  "summary": "陆天机在天机阁修炼二十年后，被师父张半仙告知下山历练。临行前，师父交给他一枚神秘玉佩，暗示与父母失踪有关。下山途中，他觉醒天机眼，看到常人无法看到的异象。到达青石镇后，卷入一起离奇命案，遇到女警苏婉儿。",
+  "word_count_target": 18000,
+  "emotional_arc": "平静->期待->震惊->决心",
+  "character_focus": ["陆天机", "张半仙", "苏婉儿"],
+  "divination_element": "天机眼觉醒",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "天机阁山门",
+      "time": "清晨",
+      "characters": ["陆天机", "张半仙"],
+      "summary": "陆天机在天机阁修炼二十年，师父张半仙告知他下山历练，交给他父母留下的玉佩，暗示身世之谜",
+      "emotional_tone": "温情",
+      "word_count_target": 4000
+    },
+    {
+      "scene_number": 2,
+      "location": "下山途中",
+      "time": "上午",
+      "characters": ["陆天机"],
+      "summary": "陆天机独自下山，途中遭遇雷雨，在避雨时意外觉醒天机眼，左眼重瞳，能看到常人无法看到的异象",
+      "emotional_tone": "震撼",
+      "word_count_target": 3500
+    },
+    {
+      "scene_number": 3,
+      "location": "青石镇茶馆",
+      "time": "中午",
+      "characters": ["陆天机", "茶博士"],
+      "summary": "陆天机到达青石镇，在茶馆休息，听闻镇上张半仙离奇死亡的消息，决定前去查看",
+      "emotional_tone": "好奇",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 4,
+      "location": "张半仙家外",
+      "time": "下午",
+      "characters": ["陆天机", "苏婉儿"],
+      "summary": "陆天机来到张半仙家外，开启天机眼发现异常，遇到女警苏婉儿，两人初次相遇，产生误会",
+      "emotional_tone": "紧张",
+      "word_count_target": 4000
+    },
+    {
+      "scene_number": 5,
+      "location": "张半仙家客厅",
+      "time": "傍晚",
+      "characters": ["陆天机", "苏婉儿"],
+      "summary": "陆天机进入现场，用天机眼查看死者，发现张半仙是被邪术夺魂而死，眉心有夺魂印，决定与苏婉儿合作调查",
+      "emotional_tone": "凝重",
+      "word_count_target": 3500
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着什么秘密",
+    "天机眼觉醒时看到的异象中有一个黑袍人",
+    "张半仙死前推算的八字与陆天机父母有关",
+    "苏婉儿提到她父亲也曾调查过类似案件"
+  ],
+  "plot_points": [
+    "陆天机下山，获得神秘玉佩",
+    "途中觉醒天机眼",
+    "听闻张半仙命案",
+    "遇到苏婉儿",
+    "发现邪术夺魂的真相",
+    "决定合作调查"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "陆天机和苏婉儿决定合作调查张半仙命案，两人建立初步信任。陆天机意识到这起案件与自己的身世有关，决心查清真相。",
+  "connection_to_next": "第2章将深入调查命案现场，发现更多线索，引出逆天阁的存在"
+}

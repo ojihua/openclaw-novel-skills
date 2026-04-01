@@ -1,0 +1,31 @@
+# 质量标准配置
+quality_thresholds:
+  total_score: 90
+  ai_degree_max: 10
+  min_word_count: 15000
+  max_word_count: 20000
+
+word_count:
+  target: 15000
+  chinese_target: 5000
+  min_scene_length: 1500
+  min_dialogue_enrichment: 300
+  min_psychological_description: 600
+  min_environment_description: 900
+  min_action_description: 600
+
+foreshadowing:
+  setup_density: 5
+  recovery_rate: 0.8
+  min_setup_per_chapter: 3
+  min_resolution_per_chapter: 2
+
+character_description:
+  min_appearance_per_chapter: 3
+  min_psychological_per_chapter: 5
+  min_action_per_chapter: 10
+
+plot_tension:
+  min_conflict_per_chapter: 2
+  min_suspense_per_chapter: 3
+  min_satisfaction_per_chapter: 1

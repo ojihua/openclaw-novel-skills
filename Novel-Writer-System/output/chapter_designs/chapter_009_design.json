@@ -1,0 +1,81 @@
+{
+  "chapter_number": 9,
+  "title": "第9章",
+  "summary": "第9章包含3个场景：在蓬莱仙岛的温情情节、在昆仑山的温情情节、在案发现场的悲伤情节",
+  "word_count_target": 15000,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "蓬莱仙岛",
+      "time": "上午",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 2,
+      "location": "昆仑山",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 3,
+      "location": "案发现场",
+      "time": "上午",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3000
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_type": "人物冲突",
+      "setup": "言语交锋",
+      "escalation": "矛盾升级",
+      "climax": "正面对抗",
+      "resolution": "一方退让",
+      "intensity": 8
+    }
+  ],
+  "suspenses": [
+    {
+      "suspense_type": "预言暗示",
+      "setup": "设置预言暗示",
+      "maintenance": "维持预言暗示的紧张感",
+      "resolution": "揭晓预言暗示的真相"
+    },
+    {
+      "suspense_type": "未知威胁",
+      "setup": "设置未知威胁",
+      "maintenance": "维持未知威胁的紧张感",
+      "resolution": "揭晓未知威胁的真相"
+    }
+  ],
+  "foreshadowing_setups": [],
+  "foreshadowing_resolutions": [],
+  "character_focus": [
+    "陆天机",
+    "苏婉儿",
+    "张半仙"
+  ],
+  "divination_element": "紫微斗数",
+  "emotional_arc": "平静->紧张->高潮->缓和",
+  "cliffhanger": "神秘的预言"
+}

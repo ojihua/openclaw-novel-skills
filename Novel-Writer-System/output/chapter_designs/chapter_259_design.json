@@ -1,0 +1,81 @@
+{
+  "chapter_number": 259,
+  "title": "阁主",
+  "summary": "第259章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->愤怒->悬疑->希望",
+  "character_focus": [
+    "莫问天",
+    "陆天机",
+    "莫倾城"
+  ],
+  "divination_element": "逆天诀",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "客栈",
+      "time": "中午",
+      "characters": [
+        "张半仙",
+        "苏婉儿",
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3866
+    },
+    {
+      "scene_number": 2,
+      "location": "青石镇",
+      "time": "黄昏",
+      "characters": [
+        "逆天阁杀手",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3529
+    },
+    {
+      "scene_number": 3,
+      "location": "草原",
+      "time": "中午",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3465
+    },
+    {
+      "scene_number": 4,
+      "location": "冰川",
+      "time": "夜晚",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3307
+    }
+  ],
+  "foreshadowing_setups": [
+    "陆天机感觉有人在暗中跟踪",
+    "天机眼看到了一个模糊的未来画面"
+  ],
+  "plot_points": [
+    "情节发展259-1",
+    "情节发展259-2",
+    "情节发展259-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第259章自然收束，为第260章铺垫",
+  "connection_to_next": "铺垫第260章的情节发展"
+}

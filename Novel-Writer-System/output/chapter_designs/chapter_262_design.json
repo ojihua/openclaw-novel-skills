@@ -1,0 +1,94 @@
+{
+  "chapter_number": 262,
+  "title": "成婚秘",
+  "summary": "第262章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->震惊->悲伤->愤怒",
+  "character_focus": [
+    "张半仙",
+    "莫问天"
+  ],
+  "divination_element": "面相手相",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "秘境",
+      "time": "黄昏",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3058
+    },
+    {
+      "scene_number": 2,
+      "location": "码头",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3368
+    },
+    {
+      "scene_number": 3,
+      "location": "沙漠",
+      "time": "夜晚",
+      "characters": [
+        "逆天阁杀手",
+        "莫问天",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3299
+    },
+    {
+      "scene_number": 4,
+      "location": "瀑布",
+      "time": "黎明",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "逆天阁杀手"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3392
+    },
+    {
+      "scene_number": 5,
+      "location": "昆仑山腰",
+      "time": "黎明",
+      "characters": [
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3515
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "天机眼看到了一个模糊的未来画面",
+    "玉佩在特定时刻会发出微弱的光芒"
+  ],
+  "plot_points": [
+    "情节发展262-1",
+    "情节发展262-2",
+    "情节发展262-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第262章自然收束，为第263章铺垫",
+  "connection_to_next": "铺垫第263章的情节发展"
+}

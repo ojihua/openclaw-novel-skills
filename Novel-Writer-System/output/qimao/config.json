@@ -1,0 +1,30 @@
+{
+  "title": "诡异时代：故事",
+  "genre": "诡异复苏",
+  "target_word_count": 60000,
+  "chapter_count": 24,
+  "words_per_chapter": 2500,
+  "main_characters": [
+    {
+      "name": "主角",
+      "description": "主角，能力出众"
+    },
+    {
+      "name": "配角",
+      "description": "重要配角"
+    }
+  ],
+  "plot_outline": [
+    "第一章：诡异降临，主角觉醒能力",
+    "第二章：加入调查局，首次接触诡异",
+    "第三章：遭遇危机，险死还生"
+  ],
+  "style": "爽文、打脸、逆袭",
+  "tone": "励志、爽快",
+  "keywords": [
+    "爽",
+    "打脸",
+    "逆袭",
+    "震惊"
+  ]
+}

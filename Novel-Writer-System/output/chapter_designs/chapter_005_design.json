@@ -1,0 +1,81 @@
+{
+  "chapter_number": 5,
+  "title": "奇门遁甲",
+  "summary": "第5章包含3个场景：在街道的紧张情节、在古墓的紧张情节、在昆仑山的愤怒情节",
+  "word_count_target": 15000,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "街道",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 2,
+      "location": "古墓",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 3,
+      "location": "昆仑山",
+      "time": "清晨",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3000
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_type": "人物冲突",
+      "setup": "言语交锋",
+      "escalation": "矛盾升级",
+      "climax": "正面对抗",
+      "resolution": "一方退让",
+      "intensity": 9
+    }
+  ],
+  "suspenses": [
+    {
+      "suspense_type": "时间压力",
+      "setup": "设置时间压力",
+      "maintenance": "维持时间压力的紧张感",
+      "resolution": "揭晓时间压力的真相"
+    },
+    {
+      "suspense_type": "预言暗示",
+      "setup": "设置预言暗示",
+      "maintenance": "维持预言暗示的紧张感",
+      "resolution": "揭晓预言暗示的真相"
+    }
+  ],
+  "foreshadowing_setups": [],
+  "foreshadowing_resolutions": [],
+  "character_focus": [
+    "陆天机",
+    "苏婉儿",
+    "张半仙"
+  ],
+  "divination_element": "梅花易数",
+  "emotional_arc": "悲伤->回忆->感悟->振作",
+  "cliffhanger": "惊人的真相揭露"
+}

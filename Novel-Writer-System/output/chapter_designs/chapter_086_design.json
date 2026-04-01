@@ -1,0 +1,64 @@
+{
+  "chapter_number": 86,
+  "title": "领悟迷",
+  "summary": "第86章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "震惊->希望->悲伤->愤怒",
+  "character_focus": [
+    "陆天机",
+    "莫倾城"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "昆仑山腰",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3148
+    },
+    {
+      "scene_number": 2,
+      "location": "昆仑山顶",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3871
+    },
+    {
+      "scene_number": 3,
+      "location": "逆天阁密室",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3545
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "张半仙欲言又止，似乎知道更多秘密"
+  ],
+  "plot_points": [
+    "情节发展86-1",
+    "情节发展86-2",
+    "情节发展86-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第86章自然收束，为第87章铺垫",
+  "connection_to_next": "铺垫第87章的情节发展"
+}

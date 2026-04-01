@@ -1,0 +1,81 @@
+{
+  "chapter_number": 70,
+  "title": "救援",
+  "summary": "第70章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->恐惧->希望->绝望",
+  "character_focus": [
+    "莫倾城",
+    "苏婉儿",
+    "陆天机",
+    "莫问天"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "苏婉儿住处",
+      "time": "傍晚",
+      "characters": [
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3962
+    },
+    {
+      "scene_number": 2,
+      "location": "西部高原",
+      "time": "午夜",
+      "characters": [
+        "莫问天",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3253
+    },
+    {
+      "scene_number": 3,
+      "location": "禁地",
+      "time": "午夜",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3642
+    },
+    {
+      "scene_number": 4,
+      "location": "昆仑山顶",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3495
+    }
+  ],
+  "foreshadowing_setups": [
+    "天空中的云彩形成了奇怪的图案",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "一只乌鸦一直在跟着他们",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展70-1",
+    "情节发展70-2",
+    "情节发展70-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第70章自然收束，为第71章铺垫",
+  "connection_to_next": "铺垫第71章的情节发展"
+}

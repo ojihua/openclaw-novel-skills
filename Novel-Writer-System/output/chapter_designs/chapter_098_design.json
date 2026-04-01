@@ -1,0 +1,85 @@
+{
+  "chapter_number": 98,
+  "title": "昆仑",
+  "summary": "第98章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->希望->恐惧->温情",
+  "character_focus": [
+    "张半仙",
+    "苏婉儿",
+    "莫倾城",
+    "陆天机"
+  ],
+  "divination_element": "铁板神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "峡谷",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3236
+    },
+    {
+      "scene_number": 2,
+      "location": "沙漠",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3451
+    },
+    {
+      "scene_number": 3,
+      "location": "湖泊",
+      "time": "中午",
+      "characters": [
+        "莫问天",
+        "莫倾城",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3536
+    },
+    {
+      "scene_number": 4,
+      "location": "古城",
+      "time": "中午",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3286
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "天机眼看到了一个模糊的未来画面",
+    "张半仙欲言又止，似乎知道更多秘密"
+  ],
+  "plot_points": [
+    "情节发展98-1",
+    "情节发展98-2",
+    "情节发展98-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第98章自然收束，为第99章铺垫",
+  "connection_to_next": "铺垫第99章的情节发展"
+}

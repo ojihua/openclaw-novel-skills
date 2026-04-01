@@ -1,0 +1,80 @@
+{
+  "chapter_number": 202,
+  "title": "余孽缘",
+  "summary": "第202章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->悲伤->决心->震惊",
+  "character_focus": [
+    "陆天机",
+    "张半仙",
+    "苏婉儿",
+    "莫问天"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "西部高原",
+      "time": "夜晚",
+      "characters": [
+        "莫倾城",
+        "张半仙",
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3382
+    },
+    {
+      "scene_number": 2,
+      "location": "秘境",
+      "time": "午夜",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3143
+    },
+    {
+      "scene_number": 3,
+      "location": "湖泊",
+      "time": "清晨",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3822
+    },
+    {
+      "scene_number": 4,
+      "location": "古道",
+      "time": "黄昏",
+      "characters": [
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3946
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "一只乌鸦一直在跟着他们",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展202-1",
+    "情节发展202-2",
+    "情节发展202-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第202章自然收束，为第203章铺垫",
+  "connection_to_next": "铺垫第203章的情节发展"
+}

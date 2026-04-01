@@ -1,0 +1,79 @@
+{
+  "chapter_number": 241,
+  "title": "发展",
+  "summary": "第241章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->悲伤->震惊->悬疑",
+  "character_focus": [
+    "逆天阁杀手",
+    "莫倾城",
+    "莫问天"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "祭坛",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3210
+    },
+    {
+      "scene_number": 2,
+      "location": "密林",
+      "time": "黄昏",
+      "characters": [
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3026
+    },
+    {
+      "scene_number": 3,
+      "location": "苏婉儿住处",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "逆天阁杀手"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3360
+    },
+    {
+      "scene_number": 4,
+      "location": "雪山",
+      "time": "傍晚",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3853
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩在特定时刻会发出微弱的光芒",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展241-1",
+    "情节发展241-2",
+    "情节发展241-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第241章自然收束，为第242章铺垫",
+  "connection_to_next": "铺垫第242章的情节发展"
+}

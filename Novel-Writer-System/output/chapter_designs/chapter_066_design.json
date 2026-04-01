@@ -1,0 +1,81 @@
+{
+  "chapter_number": 66,
+  "title": "反击秘",
+  "summary": "第66章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->温情->希望->震惊",
+  "character_focus": [
+    "张半仙",
+    "苏婉儿",
+    "莫倾城",
+    "莫问天"
+  ],
+  "divination_element": "河洛理数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "草原",
+      "time": "夜晚",
+      "characters": [
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3728
+    },
+    {
+      "scene_number": 2,
+      "location": "湖泊",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3575
+    },
+    {
+      "scene_number": 3,
+      "location": "禁地",
+      "time": "午夜",
+      "characters": [
+        "莫倾城",
+        "张半仙",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3141
+    },
+    {
+      "scene_number": 4,
+      "location": "逆天阁密室",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3620
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展66-1",
+    "情节发展66-2",
+    "情节发展66-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第66章自然收束，为第67章铺垫",
+  "connection_to_next": "铺垫第67章的情节发展"
+}

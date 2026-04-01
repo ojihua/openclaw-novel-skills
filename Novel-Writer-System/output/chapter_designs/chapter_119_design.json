@@ -1,0 +1,82 @@
+{
+  "chapter_number": 119,
+  "title": "遗迹",
+  "summary": "第119章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->紧张->绝望->恐惧",
+  "character_focus": [
+    "张半仙",
+    "莫问天",
+    "莫倾城",
+    "陆天机"
+  ],
+  "divination_element": "偷天诀",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "祭坛",
+      "time": "深夜",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3526
+    },
+    {
+      "scene_number": 2,
+      "location": "昆仑山腰",
+      "time": "深夜",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3042
+    },
+    {
+      "scene_number": 3,
+      "location": "雪山",
+      "time": "午夜",
+      "characters": [
+        "张半仙",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3610
+    },
+    {
+      "scene_number": 4,
+      "location": "瀑布",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3523
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩在特定时刻会发出微弱的光芒",
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "陆天机感觉有人在暗中跟踪"
+  ],
+  "plot_points": [
+    "情节发展119-1",
+    "情节发展119-2",
+    "情节发展119-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第119章自然收束，为第120章铺垫",
+  "connection_to_next": "铺垫第120章的情节发展"
+}

@@ -1,0 +1,68 @@
+{
+  "chapter_number": 104,
+  "title": "秘境变",
+  "summary": "第104章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "恐惧->愤怒->震惊->绝望",
+  "character_focus": [
+    "莫倾城",
+    "苏婉儿"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "西部高原",
+      "time": "夜晚",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3351
+    },
+    {
+      "scene_number": 2,
+      "location": "古城",
+      "time": "清晨",
+      "characters": [
+        "莫倾城",
+        "莫问天",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3165
+    },
+    {
+      "scene_number": 3,
+      "location": "机场",
+      "time": "午夜",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3496
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "一只乌鸦一直在跟着他们",
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "陆天机感觉有人在暗中跟踪"
+  ],
+  "plot_points": [
+    "情节发展104-1",
+    "情节发展104-2",
+    "情节发展104-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第104章自然收束，为第105章铺垫",
+  "connection_to_next": "铺垫第105章的情节发展"
+}

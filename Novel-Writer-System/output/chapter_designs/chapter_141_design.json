@@ -1,0 +1,89 @@
+{
+  "chapter_number": 141,
+  "title": "混乱",
+  "summary": "第141章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "恐惧->悲伤->愤怒->希望",
+  "character_focus": [
+    "逆天阁杀手",
+    "张半仙"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "秘境",
+      "time": "午夜",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3035
+    },
+    {
+      "scene_number": 2,
+      "location": "莫问天密室",
+      "time": "傍晚",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3719
+    },
+    {
+      "scene_number": 3,
+      "location": "昆仑山顶",
+      "time": "傍晚",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3625
+    },
+    {
+      "scene_number": 4,
+      "location": "雪山",
+      "time": "清晨",
+      "characters": [
+        "莫倾城",
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3009
+    },
+    {
+      "scene_number": 5,
+      "location": "警局",
+      "time": "上午",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3047
+    }
+  ],
+  "foreshadowing_setups": [
+    "一只乌鸦一直在跟着他们",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展141-1",
+    "情节发展141-2",
+    "情节发展141-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第141章自然收束，为第142章铺垫",
+  "connection_to_next": "铺垫第142章的情节发展"
+}

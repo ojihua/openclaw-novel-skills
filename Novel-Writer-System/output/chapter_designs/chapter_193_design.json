@@ -1,0 +1,65 @@
+{
+  "chapter_number": 193,
+  "title": "莫问天",
+  "summary": "第193章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "悬疑->绝望->恐惧->决心",
+  "character_focus": [
+    "苏婉儿",
+    "莫倾城"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "湖泊",
+      "time": "中午",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3003
+    },
+    {
+      "scene_number": 2,
+      "location": "车站",
+      "time": "下午",
+      "characters": [
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3415
+    },
+    {
+      "scene_number": 3,
+      "location": "冰川",
+      "time": "黎明",
+      "characters": [
+        "苏婉儿",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3416
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩在特定时刻会发出微弱的光芒",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "陆天机感觉有人在暗中跟踪"
+  ],
+  "plot_points": [
+    "情节发展193-1",
+    "情节发展193-2",
+    "情节发展193-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第193章自然收束，为第194章铺垫",
+  "connection_to_next": "铺垫第194章的情节发展"
+}

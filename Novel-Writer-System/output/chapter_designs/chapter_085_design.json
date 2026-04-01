@@ -1,0 +1,65 @@
+{
+  "chapter_number": 85,
+  "title": "突破",
+  "summary": "第85章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "悬疑->决心->绝望->震惊",
+  "character_focus": [
+    "张半仙",
+    "莫问天"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "机场",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3753
+    },
+    {
+      "scene_number": 2,
+      "location": "苏婉儿住处",
+      "time": "下午",
+      "characters": [
+        "张半仙",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3320
+    },
+    {
+      "scene_number": 3,
+      "location": "青石镇",
+      "time": "深夜",
+      "characters": [
+        "莫问天",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3407
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展85-1",
+    "情节发展85-2",
+    "情节发展85-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第85章自然收束，为第86章铺垫",
+  "connection_to_next": "铺垫第86章的情节发展"
+}

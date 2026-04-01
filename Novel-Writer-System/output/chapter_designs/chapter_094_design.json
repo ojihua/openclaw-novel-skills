@@ -1,0 +1,95 @@
+{
+  "chapter_number": 94,
+  "title": "秘境",
+  "summary": "第94章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "愤怒->温情->绝望->悲伤",
+  "character_focus": [
+    "陆天机",
+    "苏婉儿"
+  ],
+  "divination_element": "紫微斗数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "峡谷",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3135
+    },
+    {
+      "scene_number": 2,
+      "location": "逆天阁密室",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3227
+    },
+    {
+      "scene_number": 3,
+      "location": "驿站",
+      "time": "上午",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3760
+    },
+    {
+      "scene_number": 4,
+      "location": "医院",
+      "time": "黎明",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3922
+    },
+    {
+      "scene_number": 5,
+      "location": "沙漠",
+      "time": "黄昏",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3966
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "天机眼看到了一个模糊的未来画面",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展94-1",
+    "情节发展94-2",
+    "情节发展94-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第94章自然收束，为第95章铺垫",
+  "connection_to_next": "铺垫第95章的情节发展"
+}

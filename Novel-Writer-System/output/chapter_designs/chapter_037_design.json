@@ -1,0 +1,65 @@
+{
+  "chapter_number": 37,
+  "title": "决心秘",
+  "summary": "第37章，属于身世篇，主题是真相与抉择",
+  "word_count_target": 18000,
+  "emotional_arc": "愤怒->恐惧->紧张->希望",
+  "character_focus": [
+    "陆天机",
+    "张半仙",
+    "苏婉儿"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "警局",
+      "time": "黄昏",
+      "characters": [
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3725
+    },
+    {
+      "scene_number": 2,
+      "location": "省城",
+      "time": "中午",
+      "characters": [
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3101
+    },
+    {
+      "scene_number": 3,
+      "location": "西部高原",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3593
+    }
+  ],
+  "foreshadowing_setups": [
+    "一只乌鸦一直在跟着他们",
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "玉佩在特定时刻会发出微弱的光芒"
+  ],
+  "plot_points": [
+    "情节发展37-1",
+    "情节发展37-2",
+    "情节发展37-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第37章自然收束，为第38章铺垫",
+  "connection_to_next": "铺垫第38章的情节发展"
+}

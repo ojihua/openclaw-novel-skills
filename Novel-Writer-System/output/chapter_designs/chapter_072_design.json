@@ -1,0 +1,80 @@
+{
+  "chapter_number": 72,
+  "title": "战斗变",
+  "summary": "第72章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->悬疑->震惊->决心",
+  "character_focus": [
+    "苏婉儿",
+    "张半仙",
+    "陆天机"
+  ],
+  "divination_element": "天机眼",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "祭坛",
+      "time": "夜晚",
+      "characters": [
+        "莫倾城",
+        "苏婉儿",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3418
+    },
+    {
+      "scene_number": 2,
+      "location": "瀑布",
+      "time": "黎明",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3206
+    },
+    {
+      "scene_number": 3,
+      "location": "青石镇",
+      "time": "傍晚",
+      "characters": [
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3703
+    },
+    {
+      "scene_number": 4,
+      "location": "警局",
+      "time": "深夜",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3619
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展72-1",
+    "情节发展72-2",
+    "情节发展72-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第72章自然收束，为第73章铺垫",
+  "connection_to_next": "铺垫第73章的情节发展"
+}

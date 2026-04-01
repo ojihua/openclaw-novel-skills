@@ -1,0 +1,78 @@
+{
+  "chapter_number": 172,
+  "title": "崩溃",
+  "summary": "第172章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "恐惧->震惊->悲伤->愤怒",
+  "character_focus": [
+    "逆天阁杀手",
+    "苏婉儿"
+  ],
+  "divination_element": "六壬神课",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "张半仙住处",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3997
+    },
+    {
+      "scene_number": 2,
+      "location": "雪山",
+      "time": "午夜",
+      "characters": [
+        "张半仙",
+        "逆天阁杀手",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3243
+    },
+    {
+      "scene_number": 3,
+      "location": "古城",
+      "time": "夜晚",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3847
+    },
+    {
+      "scene_number": 4,
+      "location": "密林",
+      "time": "黎明",
+      "characters": [
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3045
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "天机眼看到了一个模糊的未来画面"
+  ],
+  "plot_points": [
+    "情节发展172-1",
+    "情节发展172-2",
+    "情节发展172-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第172章自然收束，为第173章铺垫",
+  "connection_to_next": "铺垫第173章的情节发展"
+}

@@ -1,0 +1,81 @@
+{
+  "chapter_number": 287,
+  "title": "结局",
+  "summary": "第287章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "悬疑->希望->愤怒->决心",
+  "character_focus": [
+    "逆天阁杀手",
+    "张半仙",
+    "苏婉儿",
+    "陆天机"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "草原",
+      "time": "清晨",
+      "characters": [
+        "张半仙",
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3618
+    },
+    {
+      "scene_number": 2,
+      "location": "医院",
+      "time": "中午",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3118
+    },
+    {
+      "scene_number": 3,
+      "location": "禁地",
+      "time": "傍晚",
+      "characters": [
+        "张半仙",
+        "逆天阁杀手",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3647
+    },
+    {
+      "scene_number": 4,
+      "location": "客栈",
+      "time": "中午",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "逆天阁杀手"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3047
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展287-1",
+    "情节发展287-2",
+    "情节发展287-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第287章自然收束，为第288章铺垫",
+  "connection_to_next": "铺垫第288章的情节发展"
+}

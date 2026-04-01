@@ -1,0 +1,80 @@
+{
+  "chapter_number": 266,
+  "title": "永恒迷",
+  "summary": "第266章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "愤怒->温情->悲伤->希望",
+  "character_focus": [
+    "陆天机",
+    "逆天阁杀手",
+    "张半仙",
+    "莫问天"
+  ],
+  "divination_element": "奇门遁甲",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "苏婉儿住处",
+      "time": "午夜",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3131
+    },
+    {
+      "scene_number": 2,
+      "location": "青石镇",
+      "time": "清晨",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3880
+    },
+    {
+      "scene_number": 3,
+      "location": "昆仑山脚",
+      "time": "黎明",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3556
+    },
+    {
+      "scene_number": 4,
+      "location": "车站",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3263
+    }
+  ],
+  "foreshadowing_setups": [
+    "陆天机感觉有人在暗中跟踪",
+    "张半仙欲言又止，似乎知道更多秘密"
+  ],
+  "plot_points": [
+    "情节发展266-1",
+    "情节发展266-2",
+    "情节发展266-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第266章自然收束，为第267章铺垫",
+  "connection_to_next": "铺垫第267章的情节发展"
+}

@@ -1,0 +1,78 @@
+{
+  "chapter_number": 22,
+  "title": "决心诀",
+  "summary": "第22章，属于身世篇，主题是真相与抉择",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->希望->恐惧->决心",
+  "character_focus": [
+    "陆天机",
+    "莫问天"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "逆天阁密室",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3726
+    },
+    {
+      "scene_number": 2,
+      "location": "禁地",
+      "time": "黎明",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3073
+    },
+    {
+      "scene_number": 3,
+      "location": "冰川",
+      "time": "午夜",
+      "characters": [
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 4000
+    },
+    {
+      "scene_number": 4,
+      "location": "陆天机住处",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3542
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "陆天机感觉有人在暗中跟踪",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展22-1",
+    "情节发展22-2",
+    "情节发展22-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第22章自然收束，为第23章铺垫",
+  "connection_to_next": "铺垫第23章的情节发展"
+}

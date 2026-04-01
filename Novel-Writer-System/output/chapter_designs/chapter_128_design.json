@@ -1,0 +1,76 @@
+{
+  "chapter_number": 128,
+  "title": "准备迷",
+  "summary": "第128章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->悲伤->悬疑->愤怒",
+  "character_focus": [
+    "莫倾城",
+    "逆天阁杀手"
+  ],
+  "divination_element": "紫微斗数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "雪山",
+      "time": "深夜",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3697
+    },
+    {
+      "scene_number": 2,
+      "location": "苏婉儿住处",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3191
+    },
+    {
+      "scene_number": 3,
+      "location": "昆仑山腰",
+      "time": "上午",
+      "characters": [
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3058
+    },
+    {
+      "scene_number": 4,
+      "location": "西部高原",
+      "time": "黎明",
+      "characters": [
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3479
+    }
+  ],
+  "foreshadowing_setups": [
+    "天空中的云彩形成了奇怪的图案",
+    "一只乌鸦一直在跟着他们",
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "天机眼看到了一个模糊的未来画面"
+  ],
+  "plot_points": [
+    "情节发展128-1",
+    "情节发展128-2",
+    "情节发展128-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第128章自然收束，为第129章铺垫",
+  "connection_to_next": "铺垫第129章的情节发展"
+}

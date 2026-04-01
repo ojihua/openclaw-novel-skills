@@ -1,0 +1,95 @@
+{
+  "chapter_number": 196,
+  "title": "决战",
+  "summary": "第196章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "恐惧->震惊->绝望->紧张",
+  "character_focus": [
+    "莫问天",
+    "苏婉儿",
+    "莫倾城"
+  ],
+  "divination_element": "称骨算命",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "昆仑山顶",
+      "time": "夜晚",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3905
+    },
+    {
+      "scene_number": 2,
+      "location": "街道",
+      "time": "午夜",
+      "characters": [
+        "莫倾城",
+        "张半仙",
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3757
+    },
+    {
+      "scene_number": 3,
+      "location": "青石镇",
+      "time": "午夜",
+      "characters": [
+        "莫倾城",
+        "张半仙",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3912
+    },
+    {
+      "scene_number": 4,
+      "location": "祭坛",
+      "time": "午夜",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3078
+    },
+    {
+      "scene_number": 5,
+      "location": "车站",
+      "time": "清晨",
+      "characters": [
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3069
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "陆天机感觉有人在暗中跟踪",
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展196-1",
+    "情节发展196-2",
+    "情节发展196-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第196章自然收束，为第197章铺垫",
+  "connection_to_next": "铺垫第197章的情节发展"
+}

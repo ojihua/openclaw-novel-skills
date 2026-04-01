@@ -1,0 +1,92 @@
+{
+  "chapter_number": 155,
+  "title": "天下",
+  "summary": "第155章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->希望->震惊->悲伤",
+  "character_focus": [
+    "莫倾城",
+    "逆天阁杀手",
+    "陆天机"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "古道",
+      "time": "黎明",
+      "characters": [
+        "苏婉儿",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3519
+    },
+    {
+      "scene_number": 2,
+      "location": "废墟",
+      "time": "傍晚",
+      "characters": [
+        "陆天机",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3100
+    },
+    {
+      "scene_number": 3,
+      "location": "瀑布",
+      "time": "傍晚",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3578
+    },
+    {
+      "scene_number": 4,
+      "location": "沙漠",
+      "time": "夜晚",
+      "characters": [
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3680
+    },
+    {
+      "scene_number": 5,
+      "location": "机场",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3031
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "天空中的云彩形成了奇怪的图案",
+    "陆天机感觉有人在暗中跟踪",
+    "玉佩上的符文似乎隐藏着更深的秘密"
+  ],
+  "plot_points": [
+    "情节发展155-1",
+    "情节发展155-2",
+    "情节发展155-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第155章自然收束，为第156章铺垫",
+  "connection_to_next": "铺垫第156章的情节发展"
+}

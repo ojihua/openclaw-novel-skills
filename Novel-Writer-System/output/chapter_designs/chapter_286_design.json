@@ -1,0 +1,81 @@
+{
+  "chapter_number": 286,
+  "title": "永恒迷",
+  "summary": "第286章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "恐惧->希望->悲伤->温情",
+  "character_focus": [
+    "苏婉儿",
+    "陆天机",
+    "莫问天",
+    "张半仙"
+  ],
+  "divination_element": "河洛理数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "青石镇",
+      "time": "上午",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3240
+    },
+    {
+      "scene_number": 2,
+      "location": "张半仙住处",
+      "time": "上午",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3283
+    },
+    {
+      "scene_number": 3,
+      "location": "机场",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3004
+    },
+    {
+      "scene_number": 4,
+      "location": "茶馆",
+      "time": "午夜",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3051
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展286-1",
+    "情节发展286-2",
+    "情节发展286-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第286章自然收束，为第287章铺垫",
+  "connection_to_next": "铺垫第287章的情节发展"
+}

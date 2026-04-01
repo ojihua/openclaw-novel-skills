@@ -1,0 +1,95 @@
+{
+  "chapter_number": 145,
+  "title": "逆天变",
+  "summary": "第145章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "悬疑->绝望->愤怒->震惊",
+  "character_focus": [
+    "莫问天",
+    "张半仙",
+    "莫倾城",
+    "陆天机"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "古城",
+      "time": "午夜",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "逆天阁杀手"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3855
+    },
+    {
+      "scene_number": 2,
+      "location": "古道",
+      "time": "清晨",
+      "characters": [
+        "逆天阁杀手",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3683
+    },
+    {
+      "scene_number": 3,
+      "location": "机场",
+      "time": "中午",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3697
+    },
+    {
+      "scene_number": 4,
+      "location": "密林",
+      "time": "傍晚",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3597
+    },
+    {
+      "scene_number": 5,
+      "location": "陆天机住处",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3674
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "陆天机感觉有人在暗中跟踪",
+    "天机眼看到了一个模糊的未来画面",
+    "玉佩在特定时刻会发出微弱的光芒"
+  ],
+  "plot_points": [
+    "情节发展145-1",
+    "情节发展145-2",
+    "情节发展145-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第145章自然收束，为第146章铺垫",
+  "connection_to_next": "铺垫第146章的情节发展"
+}

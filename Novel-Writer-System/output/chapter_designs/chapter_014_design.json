@@ -1,0 +1,78 @@
+{
+  "chapter_number": 14,
+  "title": "合作",
+  "summary": "第14章，属于觉醒篇，主题是觉醒与启程",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->恐惧->悲伤->希望",
+  "character_focus": [
+    "莫问天",
+    "张半仙"
+  ],
+  "divination_element": "太乙神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "茶馆",
+      "time": "黎明",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3777
+    },
+    {
+      "scene_number": 2,
+      "location": "湖泊",
+      "time": "黄昏",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3638
+    },
+    {
+      "scene_number": 3,
+      "location": "逆天阁密室",
+      "time": "下午",
+      "characters": [
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3129
+    },
+    {
+      "scene_number": 4,
+      "location": "沙漠",
+      "time": "深夜",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3660
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "玉佩在特定时刻会发出微弱的光芒"
+  ],
+  "plot_points": [
+    "情节发展14-1",
+    "情节发展14-2",
+    "情节发展14-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第14章自然收束，为第15章铺垫",
+  "connection_to_next": "铺垫第15章的情节发展"
+}

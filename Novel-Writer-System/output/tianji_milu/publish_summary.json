@@ -1,0 +1,739 @@
+{
+  "novel_name": "天机秘录",
+  "author": "与蝉对话",
+  "total_chapters": 146,
+  "total_words": 237156,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "第1章 天机阁传人",
+      "word_count": 5137
+    },
+    {
+      "number": 2,
+      "title": "第2章 离奇命案",
+      "word_count": 5277
+    },
+    {
+      "number": 3,
+      "title": "第3章 紫微斗数",
+      "word_count": 5671
+    },
+    {
+      "number": 4,
+      "title": "第4章 命格之谜",
+      "word_count": 5269
+    },
+    {
+      "number": 5,
+      "title": "第5章 奇门遁甲",
+      "word_count": 5269
+    },
+    {
+      "number": 6,
+      "title": "第6章 阴阳眼",
+      "word_count": 5267
+    },
+    {
+      "number": 7,
+      "title": "第7章 前世今生",
+      "word_count": 3564
+    },
+    {
+      "number": 8,
+      "title": "第8章 风水煞气",
+      "word_count": 2889
+    },
+    {
+      "number": 9,
+      "title": "第9章 六爻占卜",
+      "word_count": 1841
+    },
+    {
+      "number": 10,
+      "title": "第10章 天机秘录",
+      "word_count": 1634
+    },
+    {
+      "number": 11,
+      "title": "第11章 天机秘录",
+      "word_count": 1634
+    },
+    {
+      "number": 12,
+      "title": "第12章 天机秘录",
+      "word_count": 1634
+    },
+    {
+      "number": 13,
+      "title": "第13章 天机秘录",
+      "word_count": 1634
+    },
+    {
+      "number": 14,
+      "title": "第14章 天机秘录",
+      "word_count": 1634
+    },
+    {
+      "number": 15,
+      "title": "第15章 天机秘录",
+      "word_count": 1634
+    },
+    {
+      "number": 16,
+      "title": "第16章 天机秘录",
+      "word_count": 1634
+    },
+    {
+      "number": 17,
+      "title": "第17章 逆天改命",
+      "word_count": 1563
+    },
+    {
+      "number": 18,
+      "title": "第18章 逆天改命",
+      "word_count": 1563
+    },
+    {
+      "number": 19,
+      "title": "第19章 逆天改命",
+      "word_count": 1563
+    },
+    {
+      "number": 20,
+      "title": "第20章 逆天改命",
+      "word_count": 1563
+    },
+    {
+      "number": 21,
+      "title": "第21章 逆天改命",
+      "word_count": 1563
+    },
+    {
+      "number": 22,
+      "title": "第22章 逆天改命",
+      "word_count": 1563
+    },
+    {
+      "number": 23,
+      "title": "第23章 逆天改命",
+      "word_count": 1563
+    },
+    {
+      "number": 24,
+      "title": "第24章 逆天改命",
+      "word_count": 1563
+    },
+    {
+      "number": 25,
+      "title": "第25章 逆天改命",
+      "word_count": 1563
+    },
+    {
+      "number": 26,
+      "title": "第26章 逆天改命",
+      "word_count": 1563
+    },
+    {
+      "number": 27,
+      "title": "第27章 命运抉择",
+      "word_count": 1523
+    },
+    {
+      "number": 28,
+      "title": "第28章 命运抉择",
+      "word_count": 1523
+    },
+    {
+      "number": 29,
+      "title": "第29章 命运抉择",
+      "word_count": 1523
+    },
+    {
+      "number": 30,
+      "title": "第30章 命运抉择",
+      "word_count": 1523
+    },
+    {
+      "number": 31,
+      "title": "第31章 命运抉择",
+      "word_count": 1523
+    },
+    {
+      "number": 32,
+      "title": "第32章 命运抉择",
+      "word_count": 1523
+    },
+    {
+      "number": 33,
+      "title": "第33章 命运抉择",
+      "word_count": 1523
+    },
+    {
+      "number": 34,
+      "title": "第34章 命运抉择",
+      "word_count": 1523
+    },
+    {
+      "number": 35,
+      "title": "第35章 命运抉择",
+      "word_count": 1523
+    },
+    {
+      "number": 36,
+      "title": "第36章 命运抉择",
+      "word_count": 1523
+    },
+    {
+      "number": 37,
+      "title": "第37章 天机对决",
+      "word_count": 1546
+    },
+    {
+      "number": 38,
+      "title": "第38章 天机对决",
+      "word_count": 1546
+    },
+    {
+      "number": 39,
+      "title": "第39章 天机对决",
+      "word_count": 1546
+    },
+    {
+      "number": 40,
+      "title": "第40章 天机对决",
+      "word_count": 1546
+    },
+    {
+      "number": 41,
+      "title": "第41章 天机对决",
+      "word_count": 1546
+    },
+    {
+      "number": 42,
+      "title": "第42章 天机对决",
+      "word_count": 1546
+    },
+    {
+      "number": 43,
+      "title": "第43章 天机对决",
+      "word_count": 1546
+    },
+    {
+      "number": 44,
+      "title": "第44章 天机对决",
+      "word_count": 1546
+    },
+    {
+      "number": 45,
+      "title": "第45章 天机对决",
+      "word_count": 1546
+    },
+    {
+      "number": 46,
+      "title": "第46章 天机对决",
+      "word_count": 1546
+    },
+    {
+      "number": 47,
+      "title": "第47章 真相大白",
+      "word_count": 1399
+    },
+    {
+      "number": 48,
+      "title": "第48章 真相大白",
+      "word_count": 1399
+    },
+    {
+      "number": 49,
+      "title": "第49章 真相大白",
+      "word_count": 1399
+    },
+    {
+      "number": 50,
+      "title": "第50章 真相大白",
+      "word_count": 1399
+    },
+    {
+      "number": 51,
+      "title": "第51章 真相大白",
+      "word_count": 1399
+    },
+    {
+      "number": 52,
+      "title": "第52章 真相大白",
+      "word_count": 1399
+    },
+    {
+      "number": 53,
+      "title": "第53章 真相大白",
+      "word_count": 1399
+    },
+    {
+      "number": 54,
+      "title": "第54章 真相大白",
+      "word_count": 1399
+    },
+    {
+      "number": 55,
+      "title": "第55章 真相大白",
+      "word_count": 1399
+    },
+    {
+      "number": 56,
+      "title": "第56章 真相大白",
+      "word_count": 1399
+    },
+    {
+      "number": 57,
+      "title": "第57章 新的开始",
+      "word_count": 1349
+    },
+    {
+      "number": 58,
+      "title": "第58章 新的开始",
+      "word_count": 1349
+    },
+    {
+      "number": 59,
+      "title": "第59章 新的开始",
+      "word_count": 1349
+    },
+    {
+      "number": 60,
+      "title": "第60章 新的开始",
+      "word_count": 1349
+    },
+    {
+      "number": 61,
+      "title": "第61章 新的开始",
+      "word_count": 1349
+    },
+    {
+      "number": 62,
+      "title": "第62章 新的开始",
+      "word_count": 1349
+    },
+    {
+      "number": 63,
+      "title": "第63章 新的开始",
+      "word_count": 1349
+    },
+    {
+      "number": 64,
+      "title": "第64章 新的开始",
+      "word_count": 1349
+    },
+    {
+      "number": 65,
+      "title": "第65章 新的开始",
+      "word_count": 1349
+    },
+    {
+      "number": 66,
+      "title": "第66章 新的开始",
+      "word_count": 1349
+    },
+    {
+      "number": 67,
+      "title": "第67章 神秘来客",
+      "word_count": 1370
+    },
+    {
+      "number": 68,
+      "title": "第68章 神秘来客",
+      "word_count": 1370
+    },
+    {
+      "number": 69,
+      "title": "第69章 神秘来客",
+      "word_count": 1370
+    },
+    {
+      "number": 70,
+      "title": "第70章 神秘来客",
+      "word_count": 1370
+    },
+    {
+      "number": 71,
+      "title": "第71章 神秘来客",
+      "word_count": 1370
+    },
+    {
+      "number": 72,
+      "title": "第72章 神秘来客",
+      "word_count": 1370
+    },
+    {
+      "number": 73,
+      "title": "第73章 神秘来客",
+      "word_count": 1370
+    },
+    {
+      "number": 74,
+      "title": "第74章 神秘来客",
+      "word_count": 1370
+    },
+    {
+      "number": 75,
+      "title": "第75章 神秘来客",
+      "word_count": 1370
+    },
+    {
+      "number": 76,
+      "title": "第76章 神秘来客",
+      "word_count": 1370
+    },
+    {
+      "number": 77,
+      "title": "第77章 暗流涌动",
+      "word_count": 1674
+    },
+    {
+      "number": 78,
+      "title": "第78章 暗流涌动",
+      "word_count": 1674
+    },
+    {
+      "number": 79,
+      "title": "第79章 暗流涌动",
+      "word_count": 1674
+    },
+    {
+      "number": 80,
+      "title": "第80章 暗流涌动",
+      "word_count": 1674
+    },
+    {
+      "number": 81,
+      "title": "第81章 暗流涌动",
+      "word_count": 1674
+    },
+    {
+      "number": 82,
+      "title": "第82章 暗流涌动",
+      "word_count": 1674
+    },
+    {
+      "number": 83,
+      "title": "第83章 暗流涌动",
+      "word_count": 1674
+    },
+    {
+      "number": 84,
+      "title": "第84章 暗流涌动",
+      "word_count": 1674
+    },
+    {
+      "number": 85,
+      "title": "第85章 暗流涌动",
+      "word_count": 1674
+    },
+    {
+      "number": 86,
+      "title": "第86章 暗流涌动",
+      "word_count": 1674
+    },
+    {
+      "number": 87,
+      "title": "第87章 血魔伏诛",
+      "word_count": 1128
+    },
+    {
+      "number": 88,
+      "title": "第88章 血魔伏诛",
+      "word_count": 1128
+    },
+    {
+      "number": 89,
+      "title": "第89章 血魔伏诛",
+      "word_count": 1128
+    },
+    {
+      "number": 90,
+      "title": "第90章 血魔伏诛",
+      "word_count": 1128
+    },
+    {
+      "number": 91,
+      "title": "第91章 血魔伏诛",
+      "word_count": 1128
+    },
+    {
+      "number": 92,
+      "title": "第92章 血魔伏诛",
+      "word_count": 1128
+    },
+    {
+      "number": 93,
+      "title": "第93章 血魔伏诛",
+      "word_count": 1128
+    },
+    {
+      "number": 94,
+      "title": "第94章 血魔伏诛",
+      "word_count": 1128
+    },
+    {
+      "number": 95,
+      "title": "第95章 血魔伏诛",
+      "word_count": 1128
+    },
+    {
+      "number": 96,
+      "title": "第96章 血魔伏诛",
+      "word_count": 1128
+    },
+    {
+      "number": 97,
+      "title": "第97章 蓬莱仙岛",
+      "word_count": 1265
+    },
+    {
+      "number": 98,
+      "title": "第98章 蓬莱仙岛",
+      "word_count": 1265
+    },
+    {
+      "number": 99,
+      "title": "第99章 蓬莱仙岛",
+      "word_count": 1265
+    },
+    {
+      "number": 100,
+      "title": "第100章 蓬莱仙岛",
+      "word_count": 1267
+    },
+    {
+      "number": 101,
+      "title": "第101章 蓬莱仙岛",
+      "word_count": 1267
+    },
+    {
+      "number": 102,
+      "title": "第102章 蓬莱仙岛",
+      "word_count": 1267
+    },
+    {
+      "number": 103,
+      "title": "第103章 蓬莱仙岛",
+      "word_count": 1267
+    },
+    {
+      "number": 104,
+      "title": "第104章 蓬莱仙岛",
+      "word_count": 1267
+    },
+    {
+      "number": 105,
+      "title": "第105章 蓬莱仙岛",
+      "word_count": 1267
+    },
+    {
+      "number": 106,
+      "title": "第106章 蓬莱仙岛",
+      "word_count": 1267
+    },
+    {
+      "number": 107,
+      "title": "第107章 九头蛇",
+      "word_count": 1423
+    },
+    {
+      "number": 108,
+      "title": "第108章 九头蛇",
+      "word_count": 1423
+    },
+    {
+      "number": 109,
+      "title": "第109章 九头蛇",
+      "word_count": 1423
+    },
+    {
+      "number": 110,
+      "title": "第110章 九头蛇",
+      "word_count": 1423
+    },
+    {
+      "number": 111,
+      "title": "第111章 九头蛇",
+      "word_count": 1423
+    },
+    {
+      "number": 112,
+      "title": "第112章 九头蛇",
+      "word_count": 1423
+    },
+    {
+      "number": 113,
+      "title": "第113章 九头蛇",
+      "word_count": 1423
+    },
+    {
+      "number": 114,
+      "title": "第114章 九头蛇",
+      "word_count": 1423
+    },
+    {
+      "number": 115,
+      "title": "第115章 九头蛇",
+      "word_count": 1423
+    },
+    {
+      "number": 116,
+      "title": "第116章 九头蛇",
+      "word_count": 1423
+    },
+    {
+      "number": 117,
+      "title": "第117章 补天石",
+      "word_count": 1150
+    },
+    {
+      "number": 118,
+      "title": "第118章 补天石",
+      "word_count": 1150
+    },
+    {
+      "number": 119,
+      "title": "第119章 补天石",
+      "word_count": 1150
+    },
+    {
+      "number": 120,
+      "title": "第120章 补天石",
+      "word_count": 1150
+    },
+    {
+      "number": 121,
+      "title": "第121章 补天石",
+      "word_count": 1150
+    },
+    {
+      "number": 122,
+      "title": "第122章 补天石",
+      "word_count": 1150
+    },
+    {
+      "number": 123,
+      "title": "第123章 补天石",
+      "word_count": 1150
+    },
+    {
+      "number": 124,
+      "title": "第124章 补天石",
+      "word_count": 1150
+    },
+    {
+      "number": 125,
+      "title": "第125章 补天石",
+      "word_count": 1150
+    },
+    {
+      "number": 126,
+      "title": "第126章 补天石",
+      "word_count": 1150
+    },
+    {
+      "number": 127,
+      "title": "第127章 饕餮出世",
+      "word_count": 1195
+    },
+    {
+      "number": 128,
+      "title": "第128章 饕餮出世",
+      "word_count": 1195
+    },
+    {
+      "number": 129,
+      "title": "第129章 饕餮出世",
+      "word_count": 1195
+    },
+    {
+      "number": 130,
+      "title": "第130章 饕餮出世",
+      "word_count": 1195
+    },
+    {
+      "number": 131,
+      "title": "第131章 饕餮出世",
+      "word_count": 1195
+    },
+    {
+      "number": 132,
+      "title": "第132章 饕餮出世",
+      "word_count": 1195
+    },
+    {
+      "number": 133,
+      "title": "第133章 饕餮出世",
+      "word_count": 1195
+    },
+    {
+      "number": 134,
+      "title": "第134章 饕餮出世",
+      "word_count": 1195
+    },
+    {
+      "number": 135,
+      "title": "第135章 饕餮出世",
+      "word_count": 1195
+    },
+    {
+      "number": 136,
+      "title": "第136章 饕餮出世",
+      "word_count": 1195
+    },
+    {
+      "number": 137,
+      "title": "第137章 蓬莱阴谋",
+      "word_count": 1967
+    },
+    {
+      "number": 138,
+      "title": "第138章 蓬莱阴谋",
+      "word_count": 1967
+    },
+    {
+      "number": 139,
+      "title": "第139章 蓬莱阴谋",
+      "word_count": 1967
+    },
+    {
+      "number": 140,
+      "title": "第140章 蓬莱阴谋",
+      "word_count": 1967
+    },
+    {
+      "number": 141,
+      "title": "第141章 蓬莱阴谋",
+      "word_count": 1967
+    },
+    {
+      "number": 142,
+      "title": "第142章 蓬莱阴谋",
+      "word_count": 1967
+    },
+    {
+      "number": 143,
+      "title": "第143章 蓬莱阴谋",
+      "word_count": 1967
+    },
+    {
+      "number": 144,
+      "title": "第144章 蓬莱阴谋",
+      "word_count": 1967
+    },
+    {
+      "number": 145,
+      "title": "第145章 蓬莱阴谋",
+      "word_count": 1967
+    },
+    {
+      "number": 146,
+      "title": "第146章 蓬莱阴谋",
+      "word_count": 1967
+    }
+  ],
+  "created_at": "2026-03-21T14:05:04.282618"
+}

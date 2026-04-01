@@ -1,0 +1,94 @@
+{
+  "chapter_number": 27,
+  "title": "往事",
+  "summary": "第27章，属于身世篇，主题是真相与抉择",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->希望->悬疑->绝望",
+  "character_focus": [
+    "陆天机",
+    "莫问天",
+    "苏婉儿",
+    "张半仙"
+  ],
+  "divination_element": "风水堪舆",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "冰川",
+      "time": "清晨",
+      "characters": [
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3961
+    },
+    {
+      "scene_number": 2,
+      "location": "街道",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3082
+    },
+    {
+      "scene_number": 3,
+      "location": "医院",
+      "time": "夜晚",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3595
+    },
+    {
+      "scene_number": 4,
+      "location": "瀑布",
+      "time": "傍晚",
+      "characters": [
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3146
+    },
+    {
+      "scene_number": 5,
+      "location": "废墟",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3618
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展27-1",
+    "情节发展27-2",
+    "情节发展27-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第27章自然收束，为第28章铺垫",
+  "connection_to_next": "铺垫第28章的情节发展"
+}

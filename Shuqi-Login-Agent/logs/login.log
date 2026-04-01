@@ -1,0 +1,29 @@
+2026-03-23 17:13:44,074 - ShuqiLogin - INFO - 开始登录
+2026-03-23 17:13:44,074 - ShuqiLogin - INFO - 启动浏览器...
+2026-03-23 17:13:44,754 - ShuqiLogin - ERROR - 登录失败: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://login.shuqi.com/
+Call log:
+  - navigating to "https://login.shuqi.com/", waiting until "load"
+
+2026-03-23 17:15:17,729 - ShuqiLogin - INFO - 开始登录
+2026-03-23 17:15:17,729 - ShuqiLogin - INFO - 启动浏览器...
+2026-03-23 17:15:18,809 - ShuqiLogin - INFO - 访问登录页面...
+2026-03-23 17:15:21,809 - ShuqiLogin - INFO - 填写账号...
+2026-03-23 17:15:26,812 - ShuqiLogin - ERROR - 登录失败: Page.fill: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("input[placeholder*='账号'], input[placeholder*='用户名'], input[type='text']")
+    - locator resolved to 6 elements. Proceeding with the first one: <input type="text" placeholder="请输入手机号" class="iphone js-phone"/>
+    - fill("15867209881")
+  - attempting fill action
+    2 × waiting for element to be visible, enabled and editable
+      - element is not visible
+    - retrying fill action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and editable
+      - element is not visible
+    - retrying fill action
+      - waiting 100ms
+    10 × waiting for element to be visible, enabled and editable
+       - element is not visible
+     - retrying fill action
+       - waiting 500ms
+

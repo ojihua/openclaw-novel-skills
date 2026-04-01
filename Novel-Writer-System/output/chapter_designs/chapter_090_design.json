@@ -1,0 +1,79 @@
+{
+  "chapter_number": 90,
+  "title": "传承缘",
+  "summary": "第90章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->愤怒->悲伤->震惊",
+  "character_focus": [
+    "莫倾城",
+    "张半仙"
+  ],
+  "divination_element": "偷天诀",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "医院",
+      "time": "黎明",
+      "characters": [
+        "张半仙",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3298
+    },
+    {
+      "scene_number": 2,
+      "location": "警局",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3738
+    },
+    {
+      "scene_number": 3,
+      "location": "逆天阁密室",
+      "time": "上午",
+      "characters": [
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3261
+    },
+    {
+      "scene_number": 4,
+      "location": "西部高原",
+      "time": "清晨",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3532
+    }
+  ],
+  "foreshadowing_setups": [
+    "一只乌鸦一直在跟着他们",
+    "玉佩上的符文似乎隐藏着更深的秘密"
+  ],
+  "plot_points": [
+    "情节发展90-1",
+    "情节发展90-2",
+    "情节发展90-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第90章自然收束，为第91章铺垫",
+  "connection_to_next": "铺垫第91章的情节发展"
+}

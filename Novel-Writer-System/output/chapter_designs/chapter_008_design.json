@@ -1,0 +1,100 @@
+{
+  "chapter_number": 8,
+  "title": "风水煞气",
+  "summary": "第8章包含4个场景：在昆仑山的紧张情节、在莫问天密室的恐惧情节、在山洞的希望情节",
+  "word_count_target": 15000,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "昆仑山",
+      "time": "上午",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 2,
+      "location": "莫问天密室",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 3,
+      "location": "山洞",
+      "time": "下午",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 4,
+      "location": "莫问天密室",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3000
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_type": "人物冲突",
+      "setup": "言语交锋",
+      "escalation": "矛盾升级",
+      "climax": "正面对抗",
+      "resolution": "一方退让",
+      "intensity": 6
+    }
+  ],
+  "suspenses": [
+    {
+      "suspense_type": "身份谜团",
+      "setup": "设置身份谜团",
+      "maintenance": "维持身份谜团的紧张感",
+      "resolution": "揭晓身份谜团的真相"
+    },
+    {
+      "suspense_type": "预言暗示",
+      "setup": "设置预言暗示",
+      "maintenance": "维持预言暗示的紧张感",
+      "resolution": "揭晓预言暗示的真相"
+    }
+  ],
+  "foreshadowing_setups": [
+    {
+      "id": "FS002",
+      "description": "苏婉儿提到父亲失踪前提到过'天机'二字",
+      "importance": "major"
+    }
+  ],
+  "foreshadowing_resolutions": [],
+  "character_focus": [
+    "陆天机",
+    "张半仙",
+    "苏婉儿"
+  ],
+  "divination_element": "称骨算命",
+  "emotional_arc": "疑惑->调查->发现->震惊",
+  "cliffhanger": "突如其来的攻击"
+}

@@ -1,0 +1,91 @@
+{
+  "chapter_number": 123,
+  "title": "禁术局",
+  "summary": "第123章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->悬疑->悲伤->紧张",
+  "character_focus": [
+    "陆天机",
+    "苏婉儿",
+    "莫倾城"
+  ],
+  "divination_element": "称骨算命",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "禁地",
+      "time": "黄昏",
+      "characters": [
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3208
+    },
+    {
+      "scene_number": 2,
+      "location": "茶馆",
+      "time": "上午",
+      "characters": [
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3975
+    },
+    {
+      "scene_number": 3,
+      "location": "医院",
+      "time": "清晨",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3267
+    },
+    {
+      "scene_number": 4,
+      "location": "草原",
+      "time": "夜晚",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "逆天阁杀手",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3600
+    },
+    {
+      "scene_number": 5,
+      "location": "天机阁旧址",
+      "time": "傍晚",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3423
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "玉佩上的符文似乎隐藏着更深的秘密"
+  ],
+  "plot_points": [
+    "情节发展123-1",
+    "情节发展123-2",
+    "情节发展123-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第123章自然收束，为第124章铺垫",
+  "connection_to_next": "铺垫第124章的情节发展"
+}

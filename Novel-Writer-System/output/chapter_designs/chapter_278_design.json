@@ -1,0 +1,79 @@
+{
+  "chapter_number": 278,
+  "title": "成婚变",
+  "summary": "第278章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "震惊->悲伤->决心->悬疑",
+  "character_focus": [
+    "莫问天",
+    "陆天机"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "瀑布",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3686
+    },
+    {
+      "scene_number": 2,
+      "location": "莫问天密室",
+      "time": "中午",
+      "characters": [
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3664
+    },
+    {
+      "scene_number": 3,
+      "location": "禁地",
+      "time": "深夜",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3067
+    },
+    {
+      "scene_number": 4,
+      "location": "驿站",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3672
+    }
+  ],
+  "foreshadowing_setups": [
+    "陆天机感觉有人在暗中跟踪",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "天机眼看到了一个模糊的未来画面"
+  ],
+  "plot_points": [
+    "情节发展278-1",
+    "情节发展278-2",
+    "情节发展278-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第278章自然收束，为第279章铺垫",
+  "connection_to_next": "铺垫第279章的情节发展"
+}

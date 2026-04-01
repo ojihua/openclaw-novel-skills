@@ -1,0 +1,67 @@
+{
+  "chapter_number": 221,
+  "title": "新秩序迷",
+  "summary": "第221章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->愤怒->震惊->希望",
+  "character_focus": [
+    "张半仙",
+    "苏婉儿",
+    "莫倾城"
+  ],
+  "divination_element": "天机眼",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "废墟",
+      "time": "中午",
+      "characters": [
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3126
+    },
+    {
+      "scene_number": 2,
+      "location": "山洞",
+      "time": "下午",
+      "characters": [
+        "陆天机",
+        "逆天阁杀手",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3673
+    },
+    {
+      "scene_number": 3,
+      "location": "天机阁旧址",
+      "time": "黎明",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3198
+    }
+  ],
+  "foreshadowing_setups": [
+    "天空中的云彩形成了奇怪的图案",
+    "天机眼看到了一个模糊的未来画面"
+  ],
+  "plot_points": [
+    "情节发展221-1",
+    "情节发展221-2",
+    "情节发展221-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第221章自然收束，为第222章铺垫",
+  "connection_to_next": "铺垫第222章的情节发展"
+}

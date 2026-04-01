@@ -1,0 +1,81 @@
+{
+  "chapter_number": 208,
+  "title": "新秩序",
+  "summary": "第208章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "愤怒->震惊->悲伤->希望",
+  "character_focus": [
+    "逆天阁杀手",
+    "陆天机"
+  ],
+  "divination_element": "河洛理数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "峡谷",
+      "time": "黄昏",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3186
+    },
+    {
+      "scene_number": 2,
+      "location": "街道",
+      "time": "夜晚",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3241
+    },
+    {
+      "scene_number": 3,
+      "location": "苏婉儿住处",
+      "time": "中午",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3440
+    },
+    {
+      "scene_number": 4,
+      "location": "省城",
+      "time": "傍晚",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3060
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "天机眼看到了一个模糊的未来画面",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展208-1",
+    "情节发展208-2",
+    "情节发展208-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第208章自然收束，为第209章铺垫",
+  "connection_to_next": "铺垫第209章的情节发展"
+}

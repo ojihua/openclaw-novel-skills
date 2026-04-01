@@ -1,0 +1,95 @@
+{
+  "chapter_number": 207,
+  "title": "感情迷",
+  "summary": "第207章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->愤怒->希望->恐惧",
+  "character_focus": [
+    "莫问天",
+    "陆天机",
+    "逆天阁杀手"
+  ],
+  "divination_element": "称骨算命",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "昆仑山顶",
+      "time": "黎明",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3412
+    },
+    {
+      "scene_number": 2,
+      "location": "驿站",
+      "time": "下午",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "苏婉儿",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3974
+    },
+    {
+      "scene_number": 3,
+      "location": "山洞",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3544
+    },
+    {
+      "scene_number": 4,
+      "location": "悬崖",
+      "time": "中午",
+      "characters": [
+        "苏婉儿",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3437
+    },
+    {
+      "scene_number": 5,
+      "location": "秘境",
+      "time": "上午",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3091
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "一只乌鸦一直在跟着他们",
+    "玉佩在特定时刻会发出微弱的光芒"
+  ],
+  "plot_points": [
+    "情节发展207-1",
+    "情节发展207-2",
+    "情节发展207-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第207章自然收束，为第208章铺垫",
+  "connection_to_next": "铺垫第208章的情节发展"
+}

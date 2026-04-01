@@ -1,0 +1,93 @@
+{
+  "chapter_number": 171,
+  "title": "莫问天录",
+  "summary": "第171章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->绝望->愤怒->悲伤",
+  "character_focus": [
+    "苏婉儿",
+    "逆天阁杀手",
+    "莫问天"
+  ],
+  "divination_element": "天机眼",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "莫问天密室",
+      "time": "夜晚",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "苏婉儿",
+        "逆天阁杀手"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3448
+    },
+    {
+      "scene_number": 2,
+      "location": "张半仙住处",
+      "time": "黄昏",
+      "characters": [
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3231
+    },
+    {
+      "scene_number": 3,
+      "location": "瀑布",
+      "time": "黎明",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3200
+    },
+    {
+      "scene_number": 4,
+      "location": "戈壁",
+      "time": "上午",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3350
+    },
+    {
+      "scene_number": 5,
+      "location": "祭坛",
+      "time": "黄昏",
+      "characters": [
+        "张半仙",
+        "逆天阁杀手",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3277
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "陆天机感觉有人在暗中跟踪",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展171-1",
+    "情节发展171-2",
+    "情节发展171-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第171章自然收束，为第172章铺垫",
+  "connection_to_next": "铺垫第172章的情节发展"
+}

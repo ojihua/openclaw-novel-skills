@@ -1,0 +1,67 @@
+{
+  "chapter_number": 195,
+  "title": "母子之",
+  "summary": "第195章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->震惊->悲伤->愤怒",
+  "character_focus": [
+    "张半仙",
+    "莫倾城",
+    "陆天机",
+    "逆天阁杀手"
+  ],
+  "divination_element": "六壬神课",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "陆天机住处",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3310
+    },
+    {
+      "scene_number": 2,
+      "location": "祭坛",
+      "time": "黄昏",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3709
+    },
+    {
+      "scene_number": 3,
+      "location": "草原",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3138
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "某个路人的眼神让陆天机感到不安",
+    "张半仙欲言又止，似乎知道更多秘密"
+  ],
+  "plot_points": [
+    "情节发展195-1",
+    "情节发展195-2",
+    "情节发展195-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第195章自然收束，为第196章铺垫",
+  "connection_to_next": "铺垫第196章的情节发展"
+}

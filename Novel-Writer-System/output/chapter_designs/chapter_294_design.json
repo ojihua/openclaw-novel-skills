@@ -1,0 +1,94 @@
+{
+  "chapter_number": 294,
+  "title": "结局诀",
+  "summary": "第294章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "悬疑->紧张->决心->恐惧",
+  "character_focus": [
+    "莫倾城",
+    "张半仙"
+  ],
+  "divination_element": "六壬神课",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "祭坛",
+      "time": "清晨",
+      "characters": [
+        "陆天机",
+        "逆天阁杀手",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3414
+    },
+    {
+      "scene_number": 2,
+      "location": "草原",
+      "time": "夜晚",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3177
+    },
+    {
+      "scene_number": 3,
+      "location": "驿站",
+      "time": "下午",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "莫倾城",
+        "逆天阁杀手"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3968
+    },
+    {
+      "scene_number": 4,
+      "location": "冰川",
+      "time": "上午",
+      "characters": [
+        "逆天阁杀手",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3807
+    },
+    {
+      "scene_number": 5,
+      "location": "张半仙住处",
+      "time": "黄昏",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3994
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "一只乌鸦一直在跟着他们",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展294-1",
+    "情节发展294-2",
+    "情节发展294-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第294章自然收束，为第295章铺垫",
+  "connection_to_next": "铺垫第295章的情节发展"
+}

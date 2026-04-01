@@ -1,0 +1,83 @@
+{
+  "chapter_number": 213,
+  "title": "余孽",
+  "summary": "第213章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->温情->悲伤->恐惧",
+  "character_focus": [
+    "苏婉儿",
+    "陆天机",
+    "莫问天",
+    "张半仙"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "古城",
+      "time": "黎明",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3837
+    },
+    {
+      "scene_number": 2,
+      "location": "莫问天密室",
+      "time": "傍晚",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3117
+    },
+    {
+      "scene_number": 3,
+      "location": "逆天阁密室",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3472
+    },
+    {
+      "scene_number": 4,
+      "location": "冰川",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3921
+    }
+  ],
+  "foreshadowing_setups": [
+    "陆天机感觉有人在暗中跟踪",
+    "天机眼看到了一个模糊的未来画面",
+    "一只乌鸦一直在跟着他们",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展213-1",
+    "情节发展213-2",
+    "情节发展213-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第213章自然收束，为第214章铺垫",
+  "connection_to_next": "铺垫第214章的情节发展"
+}

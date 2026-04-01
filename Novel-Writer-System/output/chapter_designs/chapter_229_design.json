@@ -1,0 +1,78 @@
+{
+  "chapter_number": 229,
+  "title": "救赎",
+  "summary": "第229章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->悬疑->紧张->恐惧",
+  "character_focus": [
+    "苏婉儿",
+    "陆天机"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "苏婉儿住处",
+      "time": "深夜",
+      "characters": [
+        "莫问天",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3317
+    },
+    {
+      "scene_number": 2,
+      "location": "逆天阁密室",
+      "time": "深夜",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3724
+    },
+    {
+      "scene_number": 3,
+      "location": "湖泊",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3242
+    },
+    {
+      "scene_number": 4,
+      "location": "古城",
+      "time": "黄昏",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3056
+    }
+  ],
+  "foreshadowing_setups": [
+    "一只乌鸦一直在跟着他们",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "天机眼看到了一个模糊的未来画面",
+    "张半仙欲言又止，似乎知道更多秘密"
+  ],
+  "plot_points": [
+    "情节发展229-1",
+    "情节发展229-2",
+    "情节发展229-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第229章自然收束，为第230章铺垫",
+  "connection_to_next": "铺垫第230章的情节发展"
+}

@@ -1,0 +1,82 @@
+{
+  "chapter_number": 178,
+  "title": "相认",
+  "summary": "第178章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->悲伤->恐惧->希望",
+  "character_focus": [
+    "逆天阁杀手",
+    "陆天机",
+    "莫问天"
+  ],
+  "divination_element": "铁板神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "警局",
+      "time": "中午",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3559
+    },
+    {
+      "scene_number": 2,
+      "location": "废墟",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3617
+    },
+    {
+      "scene_number": 3,
+      "location": "峡谷",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3688
+    },
+    {
+      "scene_number": 4,
+      "location": "张半仙住处",
+      "time": "傍晚",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3245
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩在特定时刻会发出微弱的光芒",
+    "一只乌鸦一直在跟着他们",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展178-1",
+    "情节发展178-2",
+    "情节发展178-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第178章自然收束，为第179章铺垫",
+  "connection_to_next": "铺垫第179章的情节发展"
+}

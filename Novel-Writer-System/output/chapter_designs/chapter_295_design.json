@@ -1,0 +1,94 @@
+{
+  "chapter_number": 295,
+  "title": "收徒劫",
+  "summary": "第295章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "愤怒->温情->恐惧->紧张",
+  "character_focus": [
+    "张半仙",
+    "苏婉儿",
+    "莫问天"
+  ],
+  "divination_element": "奇门遁甲",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "禁地",
+      "time": "夜晚",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3614
+    },
+    {
+      "scene_number": 2,
+      "location": "码头",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3104
+    },
+    {
+      "scene_number": 3,
+      "location": "雪山",
+      "time": "夜晚",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3407
+    },
+    {
+      "scene_number": 4,
+      "location": "神殿",
+      "time": "清晨",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3182
+    },
+    {
+      "scene_number": 5,
+      "location": "戈壁",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3921
+    }
+  ],
+  "foreshadowing_setups": [
+    "一只乌鸦一直在跟着他们",
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展295-1",
+    "情节发展295-2",
+    "情节发展295-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第295章自然收束，为第296章铺垫",
+  "connection_to_next": "铺垫第296章的情节发展"
+}

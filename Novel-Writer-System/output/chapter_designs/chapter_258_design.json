@@ -1,0 +1,66 @@
+{
+  "chapter_number": 258,
+  "title": "阁主",
+  "summary": "第258章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->决心->愤怒->悲伤",
+  "character_focus": [
+    "逆天阁杀手",
+    "莫倾城",
+    "莫问天"
+  ],
+  "divination_element": "河洛理数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "密林",
+      "time": "傍晚",
+      "characters": [
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3165
+    },
+    {
+      "scene_number": 2,
+      "location": "省城",
+      "time": "下午",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3664
+    },
+    {
+      "scene_number": 3,
+      "location": "秘境",
+      "time": "上午",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3271
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "天空中的云彩形成了奇怪的图案",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展258-1",
+    "情节发展258-2",
+    "情节发展258-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第258章自然收束，为第259章铺垫",
+  "connection_to_next": "铺垫第259章的情节发展"
+}

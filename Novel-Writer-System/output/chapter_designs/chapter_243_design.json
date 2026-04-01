@@ -1,0 +1,95 @@
+{
+  "chapter_number": 243,
+  "title": "余孽劫",
+  "summary": "第243章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->悲伤->愤怒->震惊",
+  "character_focus": [
+    "逆天阁杀手",
+    "莫问天"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "苏婉儿住处",
+      "time": "夜晚",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3560
+    },
+    {
+      "scene_number": 2,
+      "location": "机场",
+      "time": "傍晚",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3767
+    },
+    {
+      "scene_number": 3,
+      "location": "西部高原",
+      "time": "午夜",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3781
+    },
+    {
+      "scene_number": 4,
+      "location": "冰川",
+      "time": "午夜",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3308
+    },
+    {
+      "scene_number": 5,
+      "location": "街道",
+      "time": "上午",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3931
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "陆天机感觉有人在暗中跟踪",
+    "天机眼看到了一个模糊的未来画面",
+    "玉佩在特定时刻会发出微弱的光芒"
+  ],
+  "plot_points": [
+    "情节发展243-1",
+    "情节发展243-2",
+    "情节发展243-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第243章自然收束，为第244章铺垫",
+  "connection_to_next": "铺垫第244章的情节发展"
+}

@@ -1,0 +1,90 @@
+{
+  "chapter_number": 143,
+  "title": "大阵",
+  "summary": "第143章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->绝望->决心->愤怒",
+  "character_focus": [
+    "莫问天",
+    "逆天阁杀手"
+  ],
+  "divination_element": "紫微斗数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "戈壁",
+      "time": "下午",
+      "characters": [
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3392
+    },
+    {
+      "scene_number": 2,
+      "location": "逆天阁密室",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3473
+    },
+    {
+      "scene_number": 3,
+      "location": "苏婉儿住处",
+      "time": "深夜",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3373
+    },
+    {
+      "scene_number": 4,
+      "location": "悬崖",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3310
+    },
+    {
+      "scene_number": 5,
+      "location": "瀑布",
+      "time": "黄昏",
+      "characters": [
+        "莫倾城",
+        "张半仙",
+        "逆天阁杀手",
+        "莫问天"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3048
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "天机眼看到了一个模糊的未来画面",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展143-1",
+    "情节发展143-2",
+    "情节发展143-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第143章自然收束，为第144章铺垫",
+  "connection_to_next": "铺垫第144章的情节发展"
+}

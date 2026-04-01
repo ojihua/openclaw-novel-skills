@@ -1,0 +1,94 @@
+{
+  "chapter_number": 83,
+  "title": "雪山",
+  "summary": "第83章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->悬疑->愤怒->恐惧",
+  "character_focus": [
+    "苏婉儿",
+    "莫问天",
+    "张半仙",
+    "陆天机"
+  ],
+  "divination_element": "奇门遁甲",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "青石镇",
+      "time": "傍晚",
+      "characters": [
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3485
+    },
+    {
+      "scene_number": 2,
+      "location": "张半仙住处",
+      "time": "清晨",
+      "characters": [
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3702
+    },
+    {
+      "scene_number": 3,
+      "location": "密林",
+      "time": "清晨",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3115
+    },
+    {
+      "scene_number": 4,
+      "location": "码头",
+      "time": "夜晚",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3897
+    },
+    {
+      "scene_number": 5,
+      "location": "废墟",
+      "time": "清晨",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3336
+    }
+  ],
+  "foreshadowing_setups": [
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "一只乌鸦一直在跟着他们",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展83-1",
+    "情节发展83-2",
+    "情节发展83-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第83章自然收束，为第84章铺垫",
+  "connection_to_next": "铺垫第84章的情节发展"
+}

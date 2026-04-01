@@ -1,0 +1,69 @@
+{
+  "chapter_number": 117,
+  "title": "相见",
+  "summary": "第117章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->愤怒->温情->悲伤",
+  "character_focus": [
+    "莫问天",
+    "苏婉儿",
+    "陆天机",
+    "莫倾城"
+  ],
+  "divination_element": "太乙神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "戈壁",
+      "time": "午夜",
+      "characters": [
+        "张半仙",
+        "苏婉儿",
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3588
+    },
+    {
+      "scene_number": 2,
+      "location": "张半仙住处",
+      "time": "夜晚",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3432
+    },
+    {
+      "scene_number": 3,
+      "location": "苏婉儿住处",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3643
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙欲言又止，似乎知道更多秘密",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展117-1",
+    "情节发展117-2",
+    "情节发展117-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第117章自然收束，为第118章铺垫",
+  "connection_to_next": "铺垫第118章的情节发展"
+}

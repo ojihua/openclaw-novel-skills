@@ -1,0 +1,64 @@
+2026-03-21 00:30:31,899 - QimaoLogin - INFO - 七猫小说登录Agent初始化完成
+2026-03-21 00:30:31,899 - QimaoLogin - INFO - 技能目录: /app/working/workspaces/default/active_skills/Qimao-Login-Agent
+2026-03-21 00:30:31,899 - QimaoLogin - INFO - Cookies文件: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/.qimao_cookies.pkl
+2026-03-21 00:30:31,899 - QimaoLogin - INFO - 配置文件: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/.qimao_config.json
+2026-03-21 00:30:31,899 - QimaoLogin - INFO - 开始密码登录七猫小说，手机号: 15867209881
+2026-03-21 00:36:43,334 - QimaoLogin - INFO - 七猫小说简化登录初始化完成
+2026-03-21 00:36:43,365 - QimaoLogin - ERROR - 登录异常: HTTPSConnectionPool(host='author.qimao.com', port=443): Max retries exceeded with url: /api/author/login (Caused by NameResolutionError("HTTPSConnection(host='author.qimao.com', port=443): Failed to resolve 'author.qimao.com' ([Errno -2] Name or service not known)"))
+2026-03-21 00:38:35,459 - QimaoLogin - INFO - 七猫小说手动登录辅助初始化完成
+2026-03-21 00:38:35,459 - QimaoLogin - INFO - 配置已保存
+2026-03-21 00:41:44,826 - QimaoLogin - INFO - 七猫小说有头浏览器登录初始化完成
+2026-03-21 00:41:44,826 - QimaoLogin - INFO - 技能目录: /app/working/workspaces/default/active_skills/Qimao-Login-Agent
+2026-03-21 00:41:44,826 - QimaoLogin - INFO - Cookies文件: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/.qimao_cookies.pkl
+2026-03-21 00:41:44,826 - QimaoLogin - INFO - 开始密码登录七猫小说，手机号: 15867209881
+2026-03-21 00:41:44,826 - QimaoLogin - INFO - 使用有头浏览器
+2026-03-21 00:41:46,914 - QimaoLogin - INFO - 访问登录页面: https://author.qimao.com/
+2026-03-21 00:41:47,210 - QimaoLogin - ERROR - 登录过程异常: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://author.qimao.com/
+Call log:
+  - navigating to "https://author.qimao.com/", waiting until "networkidle"
+
+2026-03-21 00:43:02,395 - QimaoLogin - INFO - 七猫小说浏览器登录助手初始化完成
+2026-03-21 00:43:02,395 - QimaoLogin - INFO - 启动浏览器进行手动登录...
+2026-03-21 00:43:03,269 - QimaoLogin - INFO - 打开登录页面: https://www.qimao.com/
+2026-03-21 00:54:53,003 - QimaoLogin - INFO - 七猫小说登录管理器初始化完成
+2026-03-21 00:54:53,004 - QimaoLogin - INFO - 生成手动登录指南...
+2026-03-21 01:12:13,717 - QimaoLogin - INFO - 七猫小说Chromium登录初始化完成
+2026-03-21 01:12:13,717 - QimaoLogin - INFO - Chromium路径: /usr/bin/chromium
+2026-03-21 01:12:13,796 - QimaoLogin - INFO - 启动Chromium有头浏览器登录...
+2026-03-21 01:12:13,796 - QimaoLogin - INFO - 手机号: 15867209881
+2026-03-21 01:12:14,348 - QimaoLogin - INFO - 正在启动Chromium浏览器...
+2026-03-21 01:12:14,875 - QimaoLogin - INFO - 访问: https://www.qimao.com/
+2026-03-21 01:17:44,580 - QimaoLogin - INFO - 七猫小说自动化登录初始化完成
+2026-03-21 01:17:44,651 - QimaoLogin - INFO - 开始自动化登录，手机号: 15867209881
+2026-03-21 01:17:45,188 - QimaoLogin - INFO - 启动Chromium浏览器...
+2026-03-21 01:17:45,839 - QimaoLogin - INFO - 访问七猫小说...
+2026-03-21 01:17:49,960 - QimaoLogin - INFO - 查找登录按钮...
+2026-03-21 01:17:50,011 - QimaoLogin - WARNING - 未找到登录按钮，可能需要手动点击
+2026-03-21 01:17:53,120 - QimaoLogin - INFO - 查找手机号输入框...
+2026-03-21 01:17:53,134 - QimaoLogin - WARNING - 未找到手机号输入框
+2026-03-21 01:17:53,134 - QimaoLogin - INFO - 查找密码输入框...
+2026-03-21 01:17:53,140 - QimaoLogin - WARNING - 未找到密码输入框
+2026-03-21 01:17:53,140 - QimaoLogin - INFO - 查找登录提交按钮...
+2026-03-21 01:17:53,150 - QimaoLogin - INFO - 等待登录完成...
+2026-03-21 01:17:58,151 - QimaoLogin - INFO - 当前URL: https://www.qimao.com/
+2026-03-21 01:17:58,222 - QimaoLogin - INFO - 截图已保存: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/login_result_20260321_011758.png
+2026-03-21 01:17:58,225 - QimaoLogin - INFO - 获取到 3 个cookies
+2026-03-21 01:17:58,225 - QimaoLogin - INFO - Cookies已保存: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/.qimao_cookies.pkl
+2026-03-21 01:17:58,225 - QimaoLogin - INFO - 配置已保存: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/.qimao_config.json
+2026-03-21 01:18:38,054 - QimaoLogin - INFO - 七猫小说自动化登录初始化完成
+2026-03-21 01:18:38,140 - QimaoLogin - INFO - 开始自动化登录，手机号: 15867209881
+2026-03-21 01:18:38,677 - QimaoLogin - INFO - 启动Chromium浏览器...
+2026-03-21 01:18:39,160 - QimaoLogin - INFO - 访问七猫小说...
+2026-03-21 01:18:43,108 - QimaoLogin - INFO - 查找登录按钮...
+2026-03-21 01:18:43,169 - QimaoLogin - WARNING - 未找到登录按钮，可能需要手动点击
+2026-03-21 01:18:46,266 - QimaoLogin - INFO - 查找手机号输入框...
+2026-03-21 01:18:46,276 - QimaoLogin - WARNING - 未找到手机号输入框
+2026-03-21 01:18:46,277 - QimaoLogin - INFO - 查找密码输入框...
+2026-03-21 01:18:46,284 - QimaoLogin - WARNING - 未找到密码输入框
+2026-03-21 01:18:46,284 - QimaoLogin - INFO - 查找登录提交按钮...
+2026-03-21 01:18:46,292 - QimaoLogin - INFO - 等待登录完成...
+2026-03-21 01:18:51,293 - QimaoLogin - INFO - 当前URL: https://www.qimao.com/
+2026-03-21 01:18:51,370 - QimaoLogin - INFO - 截图已保存: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/login_result_20260321_011851.png
+2026-03-21 01:18:51,372 - QimaoLogin - INFO - 获取到 3 个cookies
+2026-03-21 01:18:51,373 - QimaoLogin - INFO - Cookies已保存: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/.qimao_cookies.pkl
+2026-03-21 01:18:51,373 - QimaoLogin - INFO - 配置已保存: /app/working/workspaces/default/active_skills/Qimao-Login-Agent/.qimao_config.json

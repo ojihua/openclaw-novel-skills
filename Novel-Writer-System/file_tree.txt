@@ -1,0 +1,117 @@
+《天机秘录》项目文件结构
+================================
+
+📁 Novel-Writer-System/
+│
+├── 📁 agents/                    # Agent代码目录
+│   ├── 🐍 chapter_writer.py      # 章节写作Agent（主Agent）
+│   ├── 🐍 outline_planner.py     # 大纲规划Agent
+│   ├── 🐍 chapter_designer.py    # 章节设计Agent
+│   └── 🐍 llm_content_generator.py  # 内容生成Agent
+│
+├── 📁 config/                    # 配置文件目录
+│   ├── 📄 character_profiles.yaml   # 人物档案（5个主要人物）
+│   └── 📄 quality_standards.yaml    # 质量标准配置
+│
+├── 📁 output/                    # 输出目录（核心）
+│   │
+│   ├── 📁 chapter_designs/       # 章节设计（JSON格式）
+│   │   ├── 📄 chapter_001_design.json
+│   │   ├── 📄 chapter_002_design.json
+│   │   ├── 📄 chapter_003_design.json
+│   │   ├── 📄 chapter_004_design.json
+│   │   ├── 📄 chapter_005_design.json
+│   │   ├── 📄 chapter_006_design.json
+│   │   ├── 📄 chapter_007_design.json
+│   │   ├── 📄 chapter_008_design.json
+│   │   ├── 📄 chapter_009_design.json
+│   │   ├── 📄 chapter_010_design.json
+│   │   └── 📄 chapter_050_design.json
+│   │
+│   ├── 📁 generated_chapters/    # 生成的章节（TXT格式）
+│   │   ├── 📝 chapter_001.txt    # ✅ 已重写（新标准）
+│   │   ├── 📝 chapter_002.txt    # 🔄 待重写
+│   │   ├── 📝 chapter_003.txt    # 🔄 待重写
+│   │   ├── 📝 chapter_004.txt    # ✅ 已生成
+│   │   └── 📝 chapter_005~010.txt # ⏳ 待生成
+│   │
+│   ├── 📁 prompts/               # 提示词（Markdown格式）
+│   │   ├── 📄 chapter_001_prompt.txt
+│   │   ├── 📄 chapter_002_prompt.txt
+│   │   └── 📄 chapter_003~010_prompt.txt
+│   │
+│   ├── 📁 tianji_milu/           # 《天机秘录》完整版本
+│   │   └── 📝 天机秘录_第1-4章.txt
+│   │
+│   ├── 📄 story_outline.json     # 故事大纲（300章规划）
+│   └── 📄 market_report.txt      # 市场分析报告
+│
+└── 📄 [各种文档].md              # 项目文档
+    ├── 📄 README.md              # 项目说明
+    ├── 📄 SKILL.md               # Skill使用说明
+    ├── 📄 STORY_OUTLINE_COMPLETE.md  # 完整大纲文档（人工阅读版）
+    ├── 📄 WORKFLOW.md            # 工作流程
+    ├── 📄 FILE_STRUCTURE.md      # 文件管理规范（本文件）
+    ├── 📄 CHAPTER_001_V2_REPORT.md   # 第1章报告（新标准）
+    ├── 📄 CHAPTER_002_REPORT.md      # 第2章报告
+    ├── 📄 CHAPTER_003_REPORT.md      # 第3章报告
+    └── 📄 CHAPTER_004_REPORT.md      # 第4章报告
+
+================================
+文件关系流程图
+================================
+
+story_outline.json (大纲)
+    ↓
+chapter_XXX_design.json (章节设计)
+    ↓
+chapter_XXX_prompt.txt (提示词)
+    ↓
+chapter_XXX.txt (章节内容) ←→ ai_detector.py (质量检测)
+    ↓
+CHAPTER_XXX_REPORT.md (生成报告)
+    ↓
+天机秘录_完整版.txt (合并发布)
+
+================================
+关键文件说明
+================================
+
+🔴 核心文件（必须保留）
+├── story_outline.json          # 300章大纲
+├── character_profiles.yaml     # 人物档案
+└── chapter_XXX_design.json     # 章节设计
+
+🟡 生成文件（可重新生成）
+├── chapter_XXX.txt             # 章节内容
+├── chapter_XXX_prompt.txt      # 提示词
+└── CHAPTER_XXX_REPORT.md       # 生成报告
+
+🟢 文档文件（人工编写）
+├── STORY_OUTLINE_COMPLETE.md   # 大纲阅读版
+├── WORKFLOW.md                 # 工作流程
+└── FILE_STRUCTURE.md           # 本文件
+
+================================
+使用示例
+================================
+
+# 查看故事大纲
+cat output/story_outline.json | jq .summary
+
+# 查看第1章设计
+cat output/chapter_designs/chapter_001_design.json | jq .
+
+# 阅读第1章内容
+cat output/generated_chapters/chapter_001.txt
+
+# 查看第1章报告
+cat CHAPTER_001_V2_REPORT.md
+
+# 统计已生成章节数
+ls output/generated_chapters/chapter_*.txt | wc -l
+
+# 查找包含"莫问天"的章节
+grep -l "莫问天" output/generated_chapters/*.txt
+
+================================

@@ -1,0 +1,82 @@
+{
+  "chapter_number": 88,
+  "title": "相见",
+  "summary": "第88章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "悬疑->温情->希望->悲伤",
+  "character_focus": [
+    "莫问天",
+    "张半仙",
+    "陆天机"
+  ],
+  "divination_element": "风水堪舆",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "陆天机住处",
+      "time": "午夜",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3517
+    },
+    {
+      "scene_number": 2,
+      "location": "码头",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3525
+    },
+    {
+      "scene_number": 3,
+      "location": "机场",
+      "time": "夜晚",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3893
+    },
+    {
+      "scene_number": 4,
+      "location": "沙漠",
+      "time": "黎明",
+      "characters": [
+        "莫倾城",
+        "莫问天",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3948
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩在特定时刻会发出微弱的光芒",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展88-1",
+    "情节发展88-2",
+    "情节发展88-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第88章自然收束，为第89章铺垫",
+  "connection_to_next": "铺垫第89章的情节发展"
+}

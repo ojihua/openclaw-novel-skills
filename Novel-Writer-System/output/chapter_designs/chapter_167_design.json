@@ -1,0 +1,65 @@
+{
+  "chapter_number": 167,
+  "title": "决战",
+  "summary": "第167章，属于决战篇，主题是终极对决",
+  "word_count_target": 18000,
+  "emotional_arc": "愤怒->绝望->决心->温情",
+  "character_focus": [
+    "张半仙",
+    "逆天阁杀手"
+  ],
+  "divination_element": "面相手相",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "客栈",
+      "time": "傍晚",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3369
+    },
+    {
+      "scene_number": 2,
+      "location": "峡谷",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3743
+    },
+    {
+      "scene_number": 3,
+      "location": "车站",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "逆天阁杀手",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3024
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "张半仙欲言又止，似乎知道更多秘密"
+  ],
+  "plot_points": [
+    "情节发展167-1",
+    "情节发展167-2",
+    "情节发展167-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第167章自然收束，为第168章铺垫",
+  "connection_to_next": "铺垫第168章的情节发展"
+}

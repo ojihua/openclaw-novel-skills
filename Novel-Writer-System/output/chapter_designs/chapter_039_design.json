@@ -1,0 +1,66 @@
+{
+  "chapter_number": 39,
+  "title": "复仇诀",
+  "summary": "第39章，属于身世篇，主题是真相与抉择",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->愤怒->希望->温情",
+  "character_focus": [
+    "张半仙",
+    "陆天机"
+  ],
+  "divination_element": "河洛理数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "祭坛",
+      "time": "下午",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3302
+    },
+    {
+      "scene_number": 2,
+      "location": "瀑布",
+      "time": "傍晚",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3086
+    },
+    {
+      "scene_number": 3,
+      "location": "古道",
+      "time": "傍晚",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3173
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "天空中的云彩形成了奇怪的图案",
+    "张半仙欲言又止，似乎知道更多秘密"
+  ],
+  "plot_points": [
+    "情节发展39-1",
+    "情节发展39-2",
+    "情节发展39-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第39章自然收束，为第40章铺垫",
+  "connection_to_next": "铺垫第40章的情节发展"
+}

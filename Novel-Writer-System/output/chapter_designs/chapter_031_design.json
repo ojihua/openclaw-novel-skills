@@ -1,0 +1,66 @@
+{
+  "chapter_number": 31,
+  "title": "秘密秘",
+  "summary": "第31章，属于身世篇，主题是真相与抉择",
+  "word_count_target": 18000,
+  "emotional_arc": "悬疑->希望->悲伤->愤怒",
+  "character_focus": [
+    "张半仙",
+    "苏婉儿"
+  ],
+  "divination_element": "梅花易数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "禁地",
+      "time": "清晨",
+      "characters": [
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3485
+    },
+    {
+      "scene_number": 2,
+      "location": "西部高原",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3539
+    },
+    {
+      "scene_number": 3,
+      "location": "昆仑山腰",
+      "time": "夜晚",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3373
+    }
+  ],
+  "foreshadowing_setups": [
+    "一只乌鸦一直在跟着他们",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展31-1",
+    "情节发展31-2",
+    "情节发展31-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第31章自然收束，为第32章铺垫",
+  "connection_to_next": "铺垫第32章的情节发展"
+}

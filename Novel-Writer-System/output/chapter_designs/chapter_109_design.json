@@ -1,0 +1,82 @@
+{
+  "chapter_number": 109,
+  "title": "母亲",
+  "summary": "第109章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->希望->温情->紧张",
+  "character_focus": [
+    "莫问天",
+    "张半仙",
+    "莫倾城",
+    "陆天机"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "祭坛",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3693
+    },
+    {
+      "scene_number": 2,
+      "location": "客栈",
+      "time": "深夜",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3834
+    },
+    {
+      "scene_number": 3,
+      "location": "街道",
+      "time": "中午",
+      "characters": [
+        "莫倾城",
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3980
+    },
+    {
+      "scene_number": 4,
+      "location": "天机阁旧址",
+      "time": "傍晚",
+      "characters": [
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3387
+    }
+  ],
+  "foreshadowing_setups": [
+    "某个路人的眼神让陆天机感到不安",
+    "一只乌鸦一直在跟着他们",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "玉佩在特定时刻会发出微弱的光芒"
+  ],
+  "plot_points": [
+    "情节发展109-1",
+    "情节发展109-2",
+    "情节发展109-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第109章自然收束，为第110章铺垫",
+  "connection_to_next": "铺垫第110章的情节发展"
+}

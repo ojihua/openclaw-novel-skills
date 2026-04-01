@@ -1,0 +1,79 @@
+{
+  "chapter_number": 105,
+  "title": "传承诀",
+  "summary": "第105章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->紧张->愤怒->希望",
+  "character_focus": [
+    "张半仙",
+    "苏婉儿"
+  ],
+  "divination_element": "紫微斗数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "茶馆",
+      "time": "夜晚",
+      "characters": [
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3586
+    },
+    {
+      "scene_number": 2,
+      "location": "古道",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3954
+    },
+    {
+      "scene_number": 3,
+      "location": "省城",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3069
+    },
+    {
+      "scene_number": 4,
+      "location": "山洞",
+      "time": "黎明",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3549
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "天机眼看到了一个模糊的未来画面"
+  ],
+  "plot_points": [
+    "情节发展105-1",
+    "情节发展105-2",
+    "情节发展105-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第105章自然收束，为第106章铺垫",
+  "connection_to_next": "铺垫第106章的情节发展"
+}

@@ -1,0 +1,69 @@
+{
+  "chapter_number": 131,
+  "title": "准备",
+  "summary": "第131章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->悬疑->紧张->愤怒",
+  "character_focus": [
+    "苏婉儿",
+    "逆天阁杀手",
+    "莫问天",
+    "陆天机"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "山洞",
+      "time": "傍晚",
+      "characters": [
+        "逆天阁杀手",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3805
+    },
+    {
+      "scene_number": 2,
+      "location": "冰川",
+      "time": "清晨",
+      "characters": [
+        "莫倾城",
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3244
+    },
+    {
+      "scene_number": 3,
+      "location": "雪山",
+      "time": "中午",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3727
+    }
+  ],
+  "foreshadowing_setups": [
+    "陆天机感觉有人在暗中跟踪",
+    "天空中的云彩形成了奇怪的图案",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展131-1",
+    "情节发展131-2",
+    "情节发展131-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第131章自然收束，为第132章铺垫",
+  "connection_to_next": "铺垫第132章的情节发展"
+}

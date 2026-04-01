@@ -1,0 +1,91 @@
+{
+  "chapter_number": 58,
+  "title": "布局",
+  "summary": "第58章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->绝望->悲伤->震惊",
+  "character_focus": [
+    "莫问天",
+    "莫倾城"
+  ],
+  "divination_element": "太乙神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "山洞",
+      "time": "傍晚",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3872
+    },
+    {
+      "scene_number": 2,
+      "location": "昆仑山脚",
+      "time": "清晨",
+      "characters": [
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3801
+    },
+    {
+      "scene_number": 3,
+      "location": "客栈",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3921
+    },
+    {
+      "scene_number": 4,
+      "location": "祭坛",
+      "time": "中午",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3529
+    },
+    {
+      "scene_number": 5,
+      "location": "天机阁旧址",
+      "time": "下午",
+      "characters": [
+        "莫倾城",
+        "莫问天",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3929
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展58-1",
+    "情节发展58-2",
+    "情节发展58-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第58章自然收束，为第59章铺垫",
+  "connection_to_next": "铺垫第59章的情节发展"
+}

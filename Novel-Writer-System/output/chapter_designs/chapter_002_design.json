@@ -1,0 +1,83 @@
+{
+  "chapter_number": 2,
+  "title": "离奇命案",
+  "summary": "第2章包含3个场景：在蓬莱仙岛的悬疑情节、在蓬莱仙岛的紧张情节、在案发现场的希望情节",
+  "word_count_target": 15000,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "蓬莱仙岛",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 2,
+      "location": "蓬莱仙岛",
+      "time": "傍晚",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 3,
+      "location": "案发现场",
+      "time": "深夜",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3000
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_type": "内心冲突",
+      "setup": "两难抉择",
+      "escalation": "天人交战",
+      "climax": "下定决心",
+      "resolution": "做出选择",
+      "intensity": 6
+    },
+    {
+      "conflict_type": "人物冲突",
+      "setup": "言语交锋",
+      "escalation": "矛盾升级",
+      "climax": "正面对抗",
+      "resolution": "一方退让",
+      "intensity": 6
+    }
+  ],
+  "suspenses": [
+    {
+      "suspense_type": "时间压力",
+      "setup": "设置时间压力",
+      "maintenance": "维持时间压力的紧张感",
+      "resolution": "揭晓时间压力的真相"
+    }
+  ],
+  "foreshadowing_setups": [],
+  "foreshadowing_resolutions": [],
+  "character_focus": [
+    "陆天机",
+    "张半仙",
+    "苏婉儿"
+  ],
+  "divination_element": "八字命理",
+  "emotional_arc": "冲突->对抗->危机->化解",
+  "cliffhanger": "突然出现的神秘人物"
+}

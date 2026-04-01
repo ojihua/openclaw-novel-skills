@@ -1,0 +1,68 @@
+{
+  "chapter_number": 54,
+  "title": "突围缘",
+  "summary": "第54章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->紧张->绝望->恐惧",
+  "character_focus": [
+    "苏婉儿",
+    "陆天机",
+    "张半仙"
+  ],
+  "divination_element": "风水堪舆",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "古城",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3284
+    },
+    {
+      "scene_number": 2,
+      "location": "沙漠",
+      "time": "午夜",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3067
+    },
+    {
+      "scene_number": 3,
+      "location": "车站",
+      "time": "下午",
+      "characters": [
+        "莫倾城",
+        "苏婉儿",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3731
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展54-1",
+    "情节发展54-2",
+    "情节发展54-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第54章自然收束，为第55章铺垫",
+  "connection_to_next": "铺垫第55章的情节发展"
+}

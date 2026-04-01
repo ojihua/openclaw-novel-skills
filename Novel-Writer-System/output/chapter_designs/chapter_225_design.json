@@ -1,0 +1,67 @@
+{
+  "chapter_number": 225,
+  "title": "感情之",
+  "summary": "第225章，属于重生篇，主题是新生与重建",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->温情->希望->决心",
+  "character_focus": [
+    "苏婉儿",
+    "莫问天"
+  ],
+  "divination_element": "太乙神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "秘境",
+      "time": "傍晚",
+      "characters": [
+        "逆天阁杀手",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3670
+    },
+    {
+      "scene_number": 2,
+      "location": "车站",
+      "time": "傍晚",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 4000
+    },
+    {
+      "scene_number": 3,
+      "location": "莫问天密室",
+      "time": "黎明",
+      "characters": [
+        "莫倾城",
+        "莫问天",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3970
+    }
+  ],
+  "foreshadowing_setups": [
+    "一只乌鸦一直在跟着他们",
+    "某个路人的眼神让陆天机感到不安",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展225-1",
+    "情节发展225-2",
+    "情节发展225-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第225章自然收束，为第226章铺垫",
+  "connection_to_next": "铺垫第226章的情节发展"
+}

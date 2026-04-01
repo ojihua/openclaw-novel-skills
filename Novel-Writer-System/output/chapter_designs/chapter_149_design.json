@@ -1,0 +1,70 @@
+{
+  "chapter_number": 149,
+  "title": "抉择",
+  "summary": "第149章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->决心->震惊->悲伤",
+  "character_focus": [
+    "逆天阁杀手",
+    "莫倾城",
+    "苏婉儿",
+    "莫问天"
+  ],
+  "divination_element": "太乙神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "沙漠",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3358
+    },
+    {
+      "scene_number": 2,
+      "location": "机场",
+      "time": "中午",
+      "characters": [
+        "张半仙",
+        "莫倾城",
+        "莫问天",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3240
+    },
+    {
+      "scene_number": 3,
+      "location": "废墟",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3085
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "陆天机感觉有人在暗中跟踪",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展149-1",
+    "情节发展149-2",
+    "情节发展149-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第149章自然收束，为第150章铺垫",
+  "connection_to_next": "铺垫第150章的情节发展"
+}

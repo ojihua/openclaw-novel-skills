@@ -1,0 +1,93 @@
+{
+  "chapter_number": 121,
+  "title": "禁术",
+  "summary": "第121章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "震惊->希望->温情->悲伤",
+  "character_focus": [
+    "莫倾城",
+    "张半仙",
+    "陆天机"
+  ],
+  "divination_element": "风水堪舆",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "废墟",
+      "time": "上午",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3362
+    },
+    {
+      "scene_number": 2,
+      "location": "机场",
+      "time": "傍晚",
+      "characters": [
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3962
+    },
+    {
+      "scene_number": 3,
+      "location": "沙漠",
+      "time": "深夜",
+      "characters": [
+        "莫问天",
+        "莫倾城",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3995
+    },
+    {
+      "scene_number": 4,
+      "location": "草原",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3968
+    },
+    {
+      "scene_number": 5,
+      "location": "陆天机住处",
+      "time": "清晨",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3390
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "玉佩在特定时刻会发出微弱的光芒",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展121-1",
+    "情节发展121-2",
+    "情节发展121-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第121章自然收束，为第122章铺垫",
+  "connection_to_next": "铺垫第122章的情节发展"
+}

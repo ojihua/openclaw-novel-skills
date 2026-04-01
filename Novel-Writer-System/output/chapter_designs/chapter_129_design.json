@@ -1,0 +1,79 @@
+{
+  "chapter_number": 129,
+  "title": "天下",
+  "summary": "第129章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "悬疑->温情->恐惧->震惊",
+  "character_focus": [
+    "莫倾城",
+    "逆天阁杀手"
+  ],
+  "divination_element": "八字命理",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "古城",
+      "time": "上午",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3897
+    },
+    {
+      "scene_number": 2,
+      "location": "茶馆",
+      "time": "午夜",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3129
+    },
+    {
+      "scene_number": 3,
+      "location": "秘境",
+      "time": "夜晚",
+      "characters": [
+        "张半仙",
+        "莫倾城",
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3946
+    },
+    {
+      "scene_number": 4,
+      "location": "张半仙住处",
+      "time": "午夜",
+      "characters": [
+        "莫倾城",
+        "逆天阁杀手"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3021
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "一只乌鸦一直在跟着他们",
+    "玉佩上的符文似乎隐藏着更深的秘密"
+  ],
+  "plot_points": [
+    "情节发展129-1",
+    "情节发展129-2",
+    "情节发展129-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第129章自然收束，为第130章铺垫",
+  "connection_to_next": "铺垫第130章的情节发展"
+}

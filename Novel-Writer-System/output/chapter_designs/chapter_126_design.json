@@ -1,0 +1,78 @@
+{
+  "chapter_number": 126,
+  "title": "大阵",
+  "summary": "第126章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->温情->悬疑->恐惧",
+  "character_focus": [
+    "苏婉儿",
+    "陆天机"
+  ],
+  "divination_element": "称骨算命",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "昆仑山脚",
+      "time": "中午",
+      "characters": [
+        "苏婉儿",
+        "逆天阁杀手",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3779
+    },
+    {
+      "scene_number": 2,
+      "location": "昆仑山腰",
+      "time": "黄昏",
+      "characters": [
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3083
+    },
+    {
+      "scene_number": 3,
+      "location": "戈壁",
+      "time": "下午",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3748
+    },
+    {
+      "scene_number": 4,
+      "location": "昆仑山顶",
+      "time": "傍晚",
+      "characters": [
+        "张半仙",
+        "逆天阁杀手",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3379
+    }
+  ],
+  "foreshadowing_setups": [
+    "一只乌鸦一直在跟着他们",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展126-1",
+    "情节发展126-2",
+    "情节发展126-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第126章自然收束，为第127章铺垫",
+  "connection_to_next": "铺垫第127章的情节发展"
+}

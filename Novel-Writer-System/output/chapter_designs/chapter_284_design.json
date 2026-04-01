@@ -1,0 +1,79 @@
+{
+  "chapter_number": 284,
+  "title": "圆满",
+  "summary": "第284章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->恐惧->绝望->温情",
+  "character_focus": [
+    "陆天机",
+    "莫倾城",
+    "张半仙",
+    "苏婉儿"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "昆仑山顶",
+      "time": "上午",
+      "characters": [
+        "张半仙",
+        "陆天机",
+        "逆天阁杀手"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3160
+    },
+    {
+      "scene_number": 2,
+      "location": "古城",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3472
+    },
+    {
+      "scene_number": 3,
+      "location": "神殿",
+      "time": "下午",
+      "characters": [
+        "张半仙",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3581
+    },
+    {
+      "scene_number": 4,
+      "location": "车站",
+      "time": "深夜",
+      "characters": [
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3302
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩在特定时刻会发出微弱的光芒",
+    "天机眼看到了一个模糊的未来画面",
+    "一只乌鸦一直在跟着他们"
+  ],
+  "plot_points": [
+    "情节发展284-1",
+    "情节发展284-2",
+    "情节发展284-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第284章自然收束，为第285章铺垫",
+  "connection_to_next": "铺垫第285章的情节发展"
+}

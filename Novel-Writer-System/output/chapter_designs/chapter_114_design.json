@@ -1,0 +1,80 @@
+{
+  "chapter_number": 114,
+  "title": "领悟局",
+  "summary": "第114章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->悲伤->悬疑->愤怒",
+  "character_focus": [
+    "莫问天",
+    "陆天机",
+    "苏婉儿"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "神殿",
+      "time": "中午",
+      "characters": [
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3790
+    },
+    {
+      "scene_number": 2,
+      "location": "山洞",
+      "time": "下午",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3335
+    },
+    {
+      "scene_number": 3,
+      "location": "码头",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3048
+    },
+    {
+      "scene_number": 4,
+      "location": "青石镇",
+      "time": "夜晚",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3531
+    }
+  ],
+  "foreshadowing_setups": [
+    "天空中的云彩形成了奇怪的图案",
+    "某个路人的眼神让陆天机感到不安"
+  ],
+  "plot_points": [
+    "情节发展114-1",
+    "情节发展114-2",
+    "情节发展114-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第114章自然收束，为第115章铺垫",
+  "connection_to_next": "铺垫第115章的情节发展"
+}

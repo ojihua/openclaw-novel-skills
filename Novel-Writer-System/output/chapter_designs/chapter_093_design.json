@@ -1,0 +1,80 @@
+{
+  "chapter_number": 93,
+  "title": "秘境劫",
+  "summary": "第93章，属于昆仑篇，主题是寻根之旅",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->绝望->恐惧->希望",
+  "character_focus": [
+    "莫倾城",
+    "张半仙",
+    "陆天机"
+  ],
+  "divination_element": "太乙神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "天机阁旧址",
+      "time": "清晨",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3901
+    },
+    {
+      "scene_number": 2,
+      "location": "废墟",
+      "time": "上午",
+      "characters": [
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3021
+    },
+    {
+      "scene_number": 3,
+      "location": "青石镇",
+      "time": "黎明",
+      "characters": [
+        "莫问天",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3516
+    },
+    {
+      "scene_number": 4,
+      "location": "苏婉儿住处",
+      "time": "午夜",
+      "characters": [
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3294
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "某个路人的眼神让陆天机感到不安",
+    "天空中的云彩形成了奇怪的图案",
+    "苏婉儿的配枪对邪术有特殊的克制作用"
+  ],
+  "plot_points": [
+    "情节发展93-1",
+    "情节发展93-2",
+    "情节发展93-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第93章自然收束，为第94章铺垫",
+  "connection_to_next": "铺垫第94章的情节发展"
+}

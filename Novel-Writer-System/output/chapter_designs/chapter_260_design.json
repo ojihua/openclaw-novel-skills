@@ -1,0 +1,66 @@
+{
+  "chapter_number": 260,
+  "title": "预言秘",
+  "summary": "第260章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "悬疑->决心->悲伤->希望",
+  "character_focus": [
+    "逆天阁杀手",
+    "张半仙",
+    "莫倾城"
+  ],
+  "divination_element": "六爻占卜",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "秘境",
+      "time": "上午",
+      "characters": [
+        "苏婉儿",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3550
+    },
+    {
+      "scene_number": 2,
+      "location": "湖泊",
+      "time": "清晨",
+      "characters": [
+        "逆天阁杀手",
+        "莫问天",
+        "陆天机",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3223
+    },
+    {
+      "scene_number": 3,
+      "location": "码头",
+      "time": "中午",
+      "characters": [
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3499
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "天机眼看到了一个模糊的未来画面"
+  ],
+  "plot_points": [
+    "情节发展260-1",
+    "情节发展260-2",
+    "情节发展260-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第260章自然收束，为第261章铺垫",
+  "connection_to_next": "铺垫第261章的情节发展"
+}

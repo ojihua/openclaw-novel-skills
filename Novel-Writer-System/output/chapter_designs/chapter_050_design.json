@@ -1,0 +1,120 @@
+{
+  "chapter_number": 50,
+  "title": "第50章",
+  "summary": "第50章包含4个场景：在山洞的恐惧情节、在天机阁的决绝情节、在密室的希望情节",
+  "word_count_target": 15000,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "山洞",
+      "time": "夜晚",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 2,
+      "location": "天机阁",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决绝",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 3,
+      "location": "密室",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 4,
+      "location": "蓬莱仙岛",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3000
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_type": "人物冲突",
+      "setup": "言语交锋",
+      "escalation": "矛盾升级",
+      "climax": "正面对抗",
+      "resolution": "一方退让",
+      "intensity": 10
+    },
+    {
+      "conflict_type": "内心冲突",
+      "setup": "两难抉择",
+      "escalation": "天人交战",
+      "climax": "下定决心",
+      "resolution": "做出选择",
+      "intensity": 10
+    }
+  ],
+  "suspenses": [
+    {
+      "suspense_type": "信息差",
+      "setup": "设置信息差",
+      "maintenance": "维持信息差的紧张感",
+      "resolution": "揭晓信息差的真相"
+    },
+    {
+      "suspense_type": "未知威胁",
+      "setup": "设置未知威胁",
+      "maintenance": "维持未知威胁的紧张感",
+      "resolution": "揭晓未知威胁的真相"
+    }
+  ],
+  "foreshadowing_setups": [
+    {
+      "id": "FS050",
+      "description": "第50章设置的次要伏笔",
+      "importance": "minor"
+    }
+  ],
+  "foreshadowing_resolutions": [
+    {
+      "id": "FS004",
+      "description": "莫问天发现陆天机眼睛像妹妹莫倾城",
+      "importance": "major"
+    },
+    {
+      "id": "FS030",
+      "description": "第50章回收",
+      "importance": "minor"
+    }
+  ],
+  "character_focus": [
+    "陆天机",
+    "苏婉儿",
+    "张半仙"
+  ],
+  "divination_element": "八字命理",
+  "emotional_arc": "紧张->升级->爆发->平息",
+  "cliffhanger": "未完成的对话"
+}

@@ -1,0 +1,81 @@
+{
+  "chapter_number": 147,
+  "title": "混乱录",
+  "summary": "第147章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "决心->希望->绝望->温情",
+  "character_focus": [
+    "苏婉儿",
+    "莫倾城",
+    "逆天阁杀手"
+  ],
+  "divination_element": "河洛理数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "莫问天密室",
+      "time": "中午",
+      "characters": [
+        "苏婉儿",
+        "莫问天",
+        "莫倾城",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3847
+    },
+    {
+      "scene_number": 2,
+      "location": "冰川",
+      "time": "下午",
+      "characters": [
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3979
+    },
+    {
+      "scene_number": 3,
+      "location": "古城",
+      "time": "午夜",
+      "characters": [
+        "张半仙",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3469
+    },
+    {
+      "scene_number": 4,
+      "location": "沙漠",
+      "time": "下午",
+      "characters": [
+        "莫倾城",
+        "苏婉儿",
+        "逆天阁杀手",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3554
+    }
+  ],
+  "foreshadowing_setups": [
+    "陆天机感觉有人在暗中跟踪",
+    "天机眼看到了一个模糊的未来画面",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展147-1",
+    "情节发展147-2",
+    "情节发展147-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第147章自然收束，为第148章铺垫",
+  "connection_to_next": "铺垫第148章的情节发展"
+}

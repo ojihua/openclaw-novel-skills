@@ -1,0 +1,81 @@
+{
+  "chapter_number": 41,
+  "title": "逆天阁变",
+  "summary": "第41章，属于身世篇，主题是真相与抉择",
+  "word_count_target": 18000,
+  "emotional_arc": "悲伤->愤怒->希望->绝望",
+  "character_focus": [
+    "张半仙",
+    "苏婉儿",
+    "莫问天"
+  ],
+  "divination_element": "天机眼",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "陆天机住处",
+      "time": "下午",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3960
+    },
+    {
+      "scene_number": 2,
+      "location": "草原",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "莫问天",
+        "陆天机"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3715
+    },
+    {
+      "scene_number": 3,
+      "location": "禁地",
+      "time": "清晨",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3727
+    },
+    {
+      "scene_number": 4,
+      "location": "峡谷",
+      "time": "夜晚",
+      "characters": [
+        "张半仙",
+        "苏婉儿",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3326
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "玉佩上的符文似乎隐藏着更深的秘密"
+  ],
+  "plot_points": [
+    "情节发展41-1",
+    "情节发展41-2",
+    "情节发展41-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第41章自然收束，为第42章铺垫",
+  "connection_to_next": "铺垫第42章的情节发展"
+}

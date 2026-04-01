@@ -1,0 +1,80 @@
+{
+  "chapter_number": 59,
+  "title": "危机劫",
+  "summary": "第59章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "震惊->悬疑->绝望->紧张",
+  "character_focus": [
+    "莫倾城",
+    "苏婉儿"
+  ],
+  "divination_element": "紫微斗数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "陆天机住处",
+      "time": "中午",
+      "characters": [
+        "莫问天",
+        "陆天机",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3801
+    },
+    {
+      "scene_number": 2,
+      "location": "禁地",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "莫倾城",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3856
+    },
+    {
+      "scene_number": 3,
+      "location": "码头",
+      "time": "黎明",
+      "characters": [
+        "苏婉儿",
+        "莫倾城",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3165
+    },
+    {
+      "scene_number": 4,
+      "location": "峡谷",
+      "time": "中午",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3744
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "玉佩上的符文似乎隐藏着更深的秘密"
+  ],
+  "plot_points": [
+    "情节发展59-1",
+    "情节发展59-2",
+    "情节发展59-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第59章自然收束，为第60章铺垫",
+  "connection_to_next": "铺垫第60章的情节发展"
+}

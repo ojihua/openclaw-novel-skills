@@ -1,0 +1,96 @@
+{
+  "chapter_number": 7,
+  "title": "前世今生",
+  "summary": "第7章包含4个场景：在街道的愤怒情节、在案发现场的愤怒情节、在莫问天密室的悬疑情节",
+  "word_count_target": 15000,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "街道",
+      "time": "夜晚",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 2,
+      "location": "案发现场",
+      "time": "清晨",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "愤怒",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 3,
+      "location": "莫问天密室",
+      "time": "中午",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 4,
+      "location": "山洞",
+      "time": "上午",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3000
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_type": "人物冲突",
+      "setup": "言语交锋",
+      "escalation": "矛盾升级",
+      "climax": "正面对抗",
+      "resolution": "一方退让",
+      "intensity": 7
+    },
+    {
+      "conflict_type": "人物冲突",
+      "setup": "言语交锋",
+      "escalation": "矛盾升级",
+      "climax": "正面对抗",
+      "resolution": "一方退让",
+      "intensity": 8
+    }
+  ],
+  "suspenses": [
+    {
+      "suspense_type": "预言暗示",
+      "setup": "设置预言暗示",
+      "maintenance": "维持预言暗示的紧张感",
+      "resolution": "揭晓预言暗示的真相"
+    }
+  ],
+  "foreshadowing_setups": [],
+  "foreshadowing_resolutions": [],
+  "character_focus": [
+    "陆天机",
+    "苏婉儿",
+    "张半仙"
+  ],
+  "divination_element": "风水堪舆",
+  "emotional_arc": "疑惑->调查->发现->震惊",
+  "cliffhanger": "未完成的对话"
+}

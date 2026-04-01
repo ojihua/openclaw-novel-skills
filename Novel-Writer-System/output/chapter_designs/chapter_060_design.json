@@ -1,0 +1,67 @@
+{
+  "chapter_number": 60,
+  "title": "陷阱",
+  "summary": "第60章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "绝望->愤怒->温情->恐惧",
+  "character_focus": [
+    "苏婉儿",
+    "张半仙",
+    "莫问天"
+  ],
+  "divination_element": "天机眼",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "街道",
+      "time": "中午",
+      "characters": [
+        "莫倾城",
+        "陆天机",
+        "莫问天",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3264
+    },
+    {
+      "scene_number": 2,
+      "location": "悬崖",
+      "time": "下午",
+      "characters": [
+        "莫倾城",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3887
+    },
+    {
+      "scene_number": 3,
+      "location": "神殿",
+      "time": "下午",
+      "characters": [
+        "张半仙",
+        "莫倾城",
+        "陆天机"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3743
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "玉佩在特定时刻会发出微弱的光芒"
+  ],
+  "plot_points": [
+    "情节发展60-1",
+    "情节发展60-2",
+    "情节发展60-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第60章自然收束，为第61章铺垫",
+  "connection_to_next": "铺垫第61章的情节发展"
+}

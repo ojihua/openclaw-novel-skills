@@ -1,0 +1,77 @@
+{
+  "chapter_number": 288,
+  "title": "传艺战",
+  "summary": "第288章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->悲伤->愤怒->悬疑",
+  "character_focus": [
+    "张半仙",
+    "莫问天"
+  ],
+  "divination_element": "铁板神数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "街道",
+      "time": "夜晚",
+      "characters": [
+        "莫倾城",
+        "张半仙",
+        "苏婉儿"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3039
+    },
+    {
+      "scene_number": 2,
+      "location": "峡谷",
+      "time": "黎明",
+      "characters": [
+        "张半仙",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3040
+    },
+    {
+      "scene_number": 3,
+      "location": "车站",
+      "time": "黄昏",
+      "characters": [
+        "逆天阁杀手",
+        "苏婉儿",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3150
+    },
+    {
+      "scene_number": 4,
+      "location": "草原",
+      "time": "上午",
+      "characters": [
+        "逆天阁杀手",
+        "苏婉儿"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3268
+    }
+  ],
+  "foreshadowing_setups": [
+    "天机眼看到了一个模糊的未来画面",
+    "某个路人的眼神让陆天机感到不安",
+    "莫问天的眼神中闪过一丝复杂的情绪"
+  ],
+  "plot_points": [
+    "情节发展288-1",
+    "情节发展288-2",
+    "情节发展288-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第288章自然收束，为第289章铺垫",
+  "connection_to_next": "铺垫第289章的情节发展"
+}

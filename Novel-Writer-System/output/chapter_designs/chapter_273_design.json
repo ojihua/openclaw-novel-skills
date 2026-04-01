@@ -1,0 +1,95 @@
+{
+  "chapter_number": 273,
+  "title": "使命",
+  "summary": "第273章，属于传承篇，主题是传承与永恒",
+  "word_count_target": 18000,
+  "emotional_arc": "希望->绝望->悲伤->悬疑",
+  "character_focus": [
+    "苏婉儿",
+    "莫倾城",
+    "莫问天",
+    "张半仙"
+  ],
+  "divination_element": "天机眼",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "警局",
+      "time": "中午",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3281
+    },
+    {
+      "scene_number": 2,
+      "location": "青石镇",
+      "time": "黎明",
+      "characters": [
+        "莫问天",
+        "莫倾城",
+        "逆天阁杀手"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "恐惧",
+      "word_count_target": 3733
+    },
+    {
+      "scene_number": 3,
+      "location": "草原",
+      "time": "傍晚",
+      "characters": [
+        "陆天机",
+        "张半仙",
+        "逆天阁杀手",
+        "莫倾城"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3346
+    },
+    {
+      "scene_number": 4,
+      "location": "张半仙住处",
+      "time": "上午",
+      "characters": [
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3913
+    },
+    {
+      "scene_number": 5,
+      "location": "莫问天密室",
+      "time": "深夜",
+      "characters": [
+        "张半仙",
+        "莫问天",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "悬疑",
+      "word_count_target": 3028
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩在特定时刻会发出微弱的光芒",
+    "某个路人的眼神让陆天机感到不安",
+    "一只乌鸦一直在跟着他们",
+    "陆天机感觉有人在暗中跟踪"
+  ],
+  "plot_points": [
+    "情节发展273-1",
+    "情节发展273-2",
+    "情节发展273-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第273章自然收束，为第274章铺垫",
+  "connection_to_next": "铺垫第274章的情节发展"
+}

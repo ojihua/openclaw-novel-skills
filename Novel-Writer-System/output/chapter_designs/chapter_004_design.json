@@ -1,0 +1,72 @@
+{
+  "chapter_number": 4,
+  "title": "命格之谜",
+  "summary": "陆天机和苏婉儿从命案现场逃离后，在警局分析线索。陆天机用紫微斗数推算死者命格，发现惊人秘密。张半仙赶到，透露莫问天的往事。两人决定前往昆仑山，临行前遭遇逆天阁伏击。",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张→希望→震惊→决心",
+  "character_focus": ["陆天机", "苏婉儿", "张半仙"],
+  "divination_element": "紫微斗数",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "警局分析室",
+      "time": "凌晨三点",
+      "characters": ["陆天机", "苏婉儿"],
+      "summary": "逃离命案现场后，两人在警局分析线索。陆天机用紫微斗数推算死者命格，发现死者命格被人为改动过",
+      "emotional_tone": "紧张",
+      "word_count_target": 4000
+    },
+    {
+      "scene_number": 2,
+      "location": "警局分析室",
+      "time": "凌晨四点",
+      "characters": ["陆天机", "苏婉儿", "张半仙"],
+      "summary": "张半仙赶到，看到玉佩上的预言，讲述莫问天与陆天机父亲的往事，揭露逆天阁的阴谋",
+      "emotional_tone": "震惊",
+      "word_count_target": 5000
+    },
+    {
+      "scene_number": 3,
+      "location": "警局天台",
+      "time": "黎明前",
+      "characters": ["陆天机", "苏婉儿"],
+      "summary": "两人独处，苏婉儿表达担忧，陆天机坚定决心。情感升温，约定共同面对",
+      "emotional_tone": "温情",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 4,
+      "location": "前往机场的路上",
+      "time": "清晨",
+      "characters": ["陆天机", "苏婉儿", "张半仙"],
+      "summary": "三人决定前往昆仑山，准备出发。陆天机研究玉佩上的地图",
+      "emotional_tone": "决心",
+      "word_count_target": 3000
+    },
+    {
+      "scene_number": 5,
+      "location": "高速公路",
+      "time": "上午",
+      "characters": ["陆天机", "苏婉儿", "逆天阁杀手"],
+      "summary": "遭遇逆天阁伏击，杀手企图抢夺玉佩。陆天机施展奇门遁甲击退敌人，但发现对方只是小喽啰",
+      "emotional_tone": "惊险",
+      "word_count_target": 4000
+    }
+  ],
+  "foreshadowing_setups": [
+    "张半仙提到莫问天有一个弱点，但没有说完",
+    "玉佩上的地图显示昆仑山有三条路径，其中一条被标记为危险",
+    "杀手临死前说'阁主已经知道你们的计划'",
+    "苏婉儿发现自己的配枪对邪术有一定克制作用"
+  ],
+  "plot_points": [
+    "用紫微斗数推算出死者命格被改动",
+    "张半仙揭露莫问天与陆父的恩怨",
+    "得知逆天阁正在收集特殊命格的人",
+    "决定前往昆仑山寻找真相",
+    "遭遇第一次逆天阁袭击"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "成功击退袭击者，三人继续前往昆仑山。陆天机意识到前路艰险，但决心更坚定。苏婉儿握住他的手，表示会一直陪伴。",
+  "connection_to_next": "前往昆仑山的旅程开始，下一章将进入西部高原，遇到新的盟友或挑战"
+}

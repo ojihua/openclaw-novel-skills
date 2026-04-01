@@ -1,0 +1,97 @@
+{
+  "chapter_number": 132,
+  "title": "天下",
+  "summary": "第132章，属于逆天篇，主题是逆天改命",
+  "word_count_target": 18000,
+  "emotional_arc": "紧张->悲伤->震惊->恐惧",
+  "character_focus": [
+    "苏婉儿",
+    "莫倾城",
+    "逆天阁杀手",
+    "莫问天"
+  ],
+  "divination_element": "奇门遁甲",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "省城",
+      "time": "清晨",
+      "characters": [
+        "逆天阁杀手",
+        "张半仙",
+        "陆天机"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3474
+    },
+    {
+      "scene_number": 2,
+      "location": "雪山",
+      "time": "中午",
+      "characters": [
+        "莫问天",
+        "苏婉儿",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "震惊",
+      "word_count_target": 3479
+    },
+    {
+      "scene_number": 3,
+      "location": "峡谷",
+      "time": "深夜",
+      "characters": [
+        "逆天阁杀手",
+        "莫倾城",
+        "张半仙",
+        "莫问天"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "绝望",
+      "word_count_target": 3943
+    },
+    {
+      "scene_number": 4,
+      "location": "昆仑山脚",
+      "time": "下午",
+      "characters": [
+        "陆天机",
+        "苏婉儿",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "紧张",
+      "word_count_target": 3562
+    },
+    {
+      "scene_number": 5,
+      "location": "茶馆",
+      "time": "傍晚",
+      "characters": [
+        "逆天阁杀手",
+        "陆天机",
+        "张半仙"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3691
+    }
+  ],
+  "foreshadowing_setups": [
+    "玉佩上的符文似乎隐藏着更深的秘密",
+    "苏婉儿的配枪对邪术有特殊的克制作用",
+    "张半仙欲言又止，似乎知道更多秘密",
+    "天机眼看到了一个模糊的未来画面"
+  ],
+  "plot_points": [
+    "情节发展132-1",
+    "情节发展132-2",
+    "情节发展132-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第132章自然收束，为第133章铺垫",
+  "connection_to_next": "铺垫第133章的情节发展"
+}

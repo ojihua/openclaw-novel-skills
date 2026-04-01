@@ -1,0 +1,98 @@
+{
+  "chapter_number": 55,
+  "title": "救援",
+  "summary": "第55章，属于对决篇，主题是正邪之战",
+  "word_count_target": 18000,
+  "emotional_arc": "温情->悬疑->恐惧->愤怒",
+  "character_focus": [
+    "莫问天",
+    "苏婉儿",
+    "莫倾城",
+    "张半仙"
+  ],
+  "divination_element": "奇门遁甲",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "location": "西部高原",
+      "time": "下午",
+      "characters": [
+        "莫倾城",
+        "苏婉儿",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第1个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3464
+    },
+    {
+      "scene_number": 2,
+      "location": "悬崖",
+      "time": "黎明",
+      "characters": [
+        "陆天机",
+        "莫问天",
+        "莫倾城",
+        "苏婉儿"
+      ],
+      "summary": "第2个场景的核心情节",
+      "emotional_tone": "温情",
+      "word_count_target": 3848
+    },
+    {
+      "scene_number": 3,
+      "location": "省城",
+      "time": "下午",
+      "characters": [
+        "莫倾城",
+        "莫问天",
+        "张半仙"
+      ],
+      "summary": "第3个场景的核心情节",
+      "emotional_tone": "希望",
+      "word_count_target": 3270
+    },
+    {
+      "scene_number": 4,
+      "location": "戈壁",
+      "time": "午夜",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "陆天机",
+        "莫问天"
+      ],
+      "summary": "第4个场景的核心情节",
+      "emotional_tone": "悲伤",
+      "word_count_target": 3793
+    },
+    {
+      "scene_number": 5,
+      "location": "昆仑山腰",
+      "time": "黄昏",
+      "characters": [
+        "苏婉儿",
+        "张半仙",
+        "莫倾城"
+      ],
+      "summary": "第5个场景的核心情节",
+      "emotional_tone": "决心",
+      "word_count_target": 3678
+    }
+  ],
+  "foreshadowing_setups": [
+    "莫问天的眼神中闪过一丝复杂的情绪",
+    "某个路人的眼神让陆天机感到不安",
+    "一只乌鸦一直在跟着他们",
+    "天空中的云彩形成了奇怪的图案"
+  ],
+  "plot_points": [
+    "情节发展55-1",
+    "情节发展55-2",
+    "情节发展55-3"
+  ],
+  "ending_type": "阶段性收束",
+  "ending_description": "第55章自然收束，为第56章铺垫",
+  "connection_to_next": "铺垫第56章的情节发展"
+}
